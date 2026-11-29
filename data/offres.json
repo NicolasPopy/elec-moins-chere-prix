@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-28",
+  "mis_a_jour_le": "2026-11-29",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -884,7 +884,8 @@
     "13/11/2026 : HP 0,2059 € et HC 0,1531 € reconfirmés par deux pages Selectra (relevé du 04/11/2026) ; abonnements non relus (widget). Horaires HC saisonniers EDF pour les souscriptions depuis le 06/10/2026, sans changement de prix signalé.",
     "22/11/2026 : Selectra (relevé du 04/11) confirme HC 0,1531 et les abonnements ; HP non affiché, conservé. Selectra indique l'option HC de 6 à 36 kVA : ligne 3 kVA conservée, à vérifier.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -1442,7 +1443,8 @@
     "21/11/2026 : non revérifiée (aucun outil de lecture de pages disponible pendant la tâche planifiée, recherche web sans contenu) ; valeurs inchangées.",
     "22/11/2026 : Kelwatt (tarifs vérifiés le 16/11) confirme semaine 0,2285 / week-end 0,1710 et les abonnements 3 à 36 kVA. Aucune promotion.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -1576,7 +1578,8 @@
     "21/11/2026 : non revérifiée (aucun outil de lecture de pages disponible pendant la tâche planifiée, recherche web sans contenu) ; valeurs inchangées.",
     "22/11/2026 : Kelwatt (24/09) et Selectra (relevé du 04/11) confirment semaine 0,2259 / week-end et jour choisi 0,1691, abonnements 6 à 36 kVA inchangés.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -1702,7 +1705,8 @@
     "13/11/2026 : page officielle EDF (TTC, applicable au 15/09/2026) : semaine 0,2171 €, week-end 0,1630 €, abonnements 6 à 36 kVA identiques à la base ; confirmé par Kelwatt et JeChange. L'offre n'existe pas en 3 kVA : ligne retirée. Bannière EDF : souscription en ligne temporairement indisponible.",
     "22/11/2026 : JeChange (grille à jour au 04/11) confirme semaine 0,2171 / week-end 0,1630, abonnements 6 à 36 kVA inchangés. Seule source revérifiée aujourd'hui.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -5117,7 +5121,8 @@
     "20/11/2026 : grille complète inchangée chez Kelwatt (tarifs vérifiés le 19/11 : 3 kVA 145,56 à 36 kVA 646,56 €/an ; 0,2001 € en 3-6 kVA, 0,1985 € à partir de 9 kVA) ; 6 kVA (15,86 €/mois, 0,2001 €) confirmé par fournisseurs-electricite.com. Pas de promotion.",
     "25/11/2026 : non revérifiée (lecture des pages refusée pendant la tâche planifiée) ; valeurs inchangées.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-20"
   },
@@ -5683,7 +5688,8 @@
     "25/11/2026 : non revérifiée (lecture des pages refusée pendant la tâche planifiée) ; valeurs inchangées.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées. Conflit maintenu.",
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
@@ -5904,7 +5910,8 @@
     "25/11/2026 : non revérifiée (lecture des pages refusée pendant la tâche planifiée) ; valeurs inchangées.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées. Conflit maintenu.",
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
@@ -6157,7 +6164,8 @@
     "20/11/2026 : grille complète inchangée chez Kelwatt (vérifiée le 19/11 : 3 kVA 218,88 à 36 kVA 1 065,00 €/an ; 0,2691 € en 3-6 kVA, 0,2675 € à partir de 9 kVA) ; 6 kVA (301,20 €/an, 0,2691 €) confirmé par fournisseurs-electricite.com (18/11). Pas de promotion.",
     "25/11/2026 : non revérifiée (lecture des pages refusée pendant la tâche planifiée) ; valeurs inchangées.",
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
-    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-20"
   },
