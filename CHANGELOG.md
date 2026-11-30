@@ -1,5 +1,8 @@
 # Évolution des prix
 
+## 2026-11-30
+- Aucun changement de prix.
+
 ## 2026-11-29
 - Aucun changement de prix.
 ## 2026-11-28
