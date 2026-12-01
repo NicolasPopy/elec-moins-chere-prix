@@ -3,7 +3,6 @@
 ## 2026-12-01
 - `gaz-de-bordeaux-novafixe-bonus-base` promotions : ['100 € TTC offerts la première année'] → aucune
 - `gaz-de-bordeaux-novafixe-bonus-hphc` promotions : ['100 € TTC offerts la première année'] → aucune
-
 ## 2026-11-30
 - Aucun changement de prix.
 ## 2026-11-29
