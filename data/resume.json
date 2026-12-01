@@ -1,5 +1,5 @@
 {
- "mis_a_jour_le": "2026-11-30",
+ "mis_a_jour_le": "2026-12-01",
  "hypotheses": {
   "part_heures_creuses_hphc": 0.32,
   "consommations_kwh": [
@@ -12,14 +12,25 @@
  "classements": {
   "3kVA_2500kWh": [
    {
+    "id": "ekwateur-renouvelable-europe-base",
+    "fournisseur": "Ekwateur",
+    "offre": "Électricité 100 % renouvelable Europe",
+    "option": "base",
+    "cout_annuel": 583.81,
+    "cout_annuel_promo_deduite": 583.81,
+    "cout_3_ans_promo_deduite": 1751.43,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 596.97,
-    "cout_annuel_promo_deduite": 496.97,
-    "cout_3_ans_promo_deduite": 1690.91,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 596.97,
+    "cout_3_ans_promo_deduite": 1790.91,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -28,19 +39,8 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 604.81,
-    "cout_annuel_promo_deduite": 504.81,
-    "cout_3_ans_promo_deduite": 1714.43,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "ekwateur-renouvelable-europe-base",
-    "fournisseur": "Ekwateur",
-    "offre": "Électricité 100 % renouvelable Europe",
-    "option": "base",
-    "cout_annuel": 583.81,
-    "cout_annuel_promo_deduite": 583.81,
-    "cout_3_ans_promo_deduite": 1751.43,
+    "cout_annuel_promo_deduite": 604.81,
+    "cout_3_ans_promo_deduite": 1814.43,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -388,14 +388,25 @@
   ],
   "3kVA_4500kWh": [
    {
+    "id": "ekwateur-renouvelable-europe-base",
+    "fournisseur": "Ekwateur",
+    "offre": "Électricité 100 % renouvelable Europe",
+    "option": "base",
+    "cout_annuel": 934.41,
+    "cout_annuel_promo_deduite": 934.41,
+    "cout_3_ans_promo_deduite": 2803.23,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 958.1,
-    "cout_annuel_promo_deduite": 858.1,
-    "cout_3_ans_promo_deduite": 2774.29,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 958.1,
+    "cout_3_ans_promo_deduite": 2874.29,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -404,19 +415,8 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 972.21,
-    "cout_annuel_promo_deduite": 872.21,
-    "cout_3_ans_promo_deduite": 2816.63,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "ekwateur-renouvelable-europe-base",
-    "fournisseur": "Ekwateur",
-    "offre": "Électricité 100 % renouvelable Europe",
-    "option": "base",
-    "cout_annuel": 934.41,
-    "cout_annuel_promo_deduite": 934.41,
-    "cout_3_ans_promo_deduite": 2803.23,
+    "cout_annuel_promo_deduite": 972.21,
+    "cout_3_ans_promo_deduite": 2916.63,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -764,14 +764,25 @@
   ],
   "3kVA_8000kWh": [
    {
+    "id": "ekwateur-renouvelable-europe-base",
+    "fournisseur": "Ekwateur",
+    "offre": "Électricité 100 % renouvelable Europe",
+    "option": "base",
+    "cout_annuel": 1547.96,
+    "cout_annuel_promo_deduite": 1547.96,
+    "cout_3_ans_promo_deduite": 4643.88,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1590.07,
-    "cout_annuel_promo_deduite": 1490.07,
-    "cout_3_ans_promo_deduite": 4670.22,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1590.07,
+    "cout_3_ans_promo_deduite": 4770.22,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -780,19 +791,8 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1615.16,
-    "cout_annuel_promo_deduite": 1515.16,
-    "cout_3_ans_promo_deduite": 4745.48,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "ekwateur-renouvelable-europe-base",
-    "fournisseur": "Ekwateur",
-    "offre": "Électricité 100 % renouvelable Europe",
-    "option": "base",
-    "cout_annuel": 1547.96,
-    "cout_annuel_promo_deduite": 1547.96,
-    "cout_3_ans_promo_deduite": 4643.88,
+    "cout_annuel_promo_deduite": 1615.16,
+    "cout_3_ans_promo_deduite": 4845.48,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1140,28 +1140,6 @@
   ],
   "6kVA_2500kWh": [
    {
-    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "hphc",
-    "cout_annuel": 641.85,
-    "cout_annuel_promo_deduite": 541.85,
-    "cout_3_ans_promo_deduite": 1825.55,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 649.69,
-    "cout_annuel_promo_deduite": 549.69,
-    "cout_3_ans_promo_deduite": 1849.07,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
     "id": "ekwateur-renouvelable-europe-base",
     "fournisseur": "Ekwateur",
     "offre": "Électricité 100 % renouvelable Europe",
@@ -1184,6 +1162,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "hphc",
+    "cout_annuel": 641.85,
+    "cout_annuel_promo_deduite": 641.85,
+    "cout_3_ans_promo_deduite": 1925.55,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "totalenergies-access-base",
     "fournisseur": "TotalEnergies",
     "offre": "Access Électricité",
@@ -1202,6 +1191,17 @@
     "cout_annuel": 649.57,
     "cout_annuel_promo_deduite": 649.57,
     "cout_3_ans_promo_deduite": 1948.71,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 649.69,
+    "cout_annuel_promo_deduite": 649.69,
+    "cout_3_ans_promo_deduite": 1949.07,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1615,28 +1615,6 @@
   ],
   "6kVA_4500kWh": [
    {
-    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "hphc",
-    "cout_annuel": 1002.98,
-    "cout_annuel_promo_deduite": 902.98,
-    "cout_3_ans_promo_deduite": 2908.93,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1017.09,
-    "cout_annuel_promo_deduite": 917.09,
-    "cout_3_ans_promo_deduite": 2951.27,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
     "id": "ekwateur-renouvelable-europe-base",
     "fournisseur": "Ekwateur",
     "offre": "Électricité 100 % renouvelable Europe",
@@ -1659,6 +1637,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "hphc",
+    "cout_annuel": 1002.98,
+    "cout_annuel_promo_deduite": 1002.98,
+    "cout_3_ans_promo_deduite": 3008.93,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "totalenergies-access-base",
     "fournisseur": "TotalEnergies",
     "offre": "Access Électricité",
@@ -1677,6 +1666,17 @@
     "cout_annuel": 1016.97,
     "cout_annuel_promo_deduite": 1016.97,
     "cout_3_ans_promo_deduite": 3050.91,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1017.09,
+    "cout_annuel_promo_deduite": 1017.09,
+    "cout_3_ans_promo_deduite": 3051.27,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2090,28 +2090,6 @@
   ],
   "6kVA_8000kWh": [
    {
-    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "hphc",
-    "cout_annuel": 1634.95,
-    "cout_annuel_promo_deduite": 1534.95,
-    "cout_3_ans_promo_deduite": 4804.86,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1660.04,
-    "cout_annuel_promo_deduite": 1560.04,
-    "cout_3_ans_promo_deduite": 4880.12,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
     "id": "ekwateur-renouvelable-europe-base",
     "fournisseur": "Ekwateur",
     "offre": "Électricité 100 % renouvelable Europe",
@@ -2134,6 +2112,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "hphc",
+    "cout_annuel": 1634.95,
+    "cout_annuel_promo_deduite": 1634.95,
+    "cout_3_ans_promo_deduite": 4904.86,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "totalenergies-access-base",
     "fournisseur": "TotalEnergies",
     "offre": "Access Électricité",
@@ -2152,6 +2141,17 @@
     "cout_annuel": 1659.92,
     "cout_annuel_promo_deduite": 1659.92,
     "cout_3_ans_promo_deduite": 4979.76,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1660.04,
+    "cout_annuel_promo_deduite": 1660.04,
+    "cout_3_ans_promo_deduite": 4980.12,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2570,20 +2570,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 689.97,
-    "cout_annuel_promo_deduite": 589.97,
-    "cout_3_ans_promo_deduite": 1969.91,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 694.31,
-    "cout_annuel_promo_deduite": 594.31,
-    "cout_3_ans_promo_deduite": 1982.93,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 689.97,
+    "cout_3_ans_promo_deduite": 2069.91,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -2594,6 +2583,17 @@
     "cout_annuel": 693.33,
     "cout_annuel_promo_deduite": 693.33,
     "cout_3_ans_promo_deduite": 2079.99,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 694.31,
+    "cout_annuel_promo_deduite": 694.31,
+    "cout_3_ans_promo_deduite": 2082.93,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3034,20 +3034,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1051.1,
-    "cout_annuel_promo_deduite": 951.1,
-    "cout_3_ans_promo_deduite": 3053.29,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1058.91,
-    "cout_annuel_promo_deduite": 958.91,
-    "cout_3_ans_promo_deduite": 3076.73,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1051.1,
+    "cout_3_ans_promo_deduite": 3153.29,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -3058,6 +3047,17 @@
     "cout_annuel": 1054.46,
     "cout_annuel_promo_deduite": 1054.46,
     "cout_3_ans_promo_deduite": 3163.37,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1058.91,
+    "cout_annuel_promo_deduite": 1058.91,
+    "cout_3_ans_promo_deduite": 3176.73,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3498,20 +3498,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1683.07,
-    "cout_annuel_promo_deduite": 1583.07,
-    "cout_3_ans_promo_deduite": 4949.22,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1696.96,
-    "cout_annuel_promo_deduite": 1596.96,
-    "cout_3_ans_promo_deduite": 4990.88,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1683.07,
+    "cout_3_ans_promo_deduite": 5049.22,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -3522,6 +3511,17 @@
     "cout_annuel": 1686.43,
     "cout_annuel_promo_deduite": 1686.43,
     "cout_3_ans_promo_deduite": 5059.3,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1696.96,
+    "cout_annuel_promo_deduite": 1696.96,
+    "cout_3_ans_promo_deduite": 5090.88,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3962,9 +3962,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 736.53,
-    "cout_annuel_promo_deduite": 636.53,
-    "cout_3_ans_promo_deduite": 2109.59,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 736.53,
+    "cout_3_ans_promo_deduite": 2209.59,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -3973,9 +3973,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 740.87,
-    "cout_annuel_promo_deduite": 640.87,
-    "cout_3_ans_promo_deduite": 2122.61,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 740.87,
+    "cout_3_ans_promo_deduite": 2222.61,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -4426,20 +4426,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1097.66,
-    "cout_annuel_promo_deduite": 997.66,
-    "cout_3_ans_promo_deduite": 3192.97,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1105.47,
-    "cout_annuel_promo_deduite": 1005.47,
-    "cout_3_ans_promo_deduite": 3216.41,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1097.66,
+    "cout_3_ans_promo_deduite": 3292.97,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -4450,6 +4439,17 @@
     "cout_annuel": 1105.22,
     "cout_annuel_promo_deduite": 1105.22,
     "cout_3_ans_promo_deduite": 3315.65,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1105.47,
+    "cout_annuel_promo_deduite": 1105.47,
+    "cout_3_ans_promo_deduite": 3316.41,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4890,20 +4890,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1729.63,
-    "cout_annuel_promo_deduite": 1629.63,
-    "cout_3_ans_promo_deduite": 5088.9,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1743.52,
-    "cout_annuel_promo_deduite": 1643.52,
-    "cout_3_ans_promo_deduite": 5130.56,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1729.63,
+    "cout_3_ans_promo_deduite": 5188.9,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -4914,6 +4903,17 @@
     "cout_annuel": 1737.19,
     "cout_annuel_promo_deduite": 1737.19,
     "cout_3_ans_promo_deduite": 5211.58,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1743.52,
+    "cout_annuel_promo_deduite": 1743.52,
+    "cout_3_ans_promo_deduite": 5230.56,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5354,20 +5354,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 780.21,
-    "cout_annuel_promo_deduite": 680.21,
-    "cout_3_ans_promo_deduite": 2240.63,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 784.55,
-    "cout_annuel_promo_deduite": 684.55,
-    "cout_3_ans_promo_deduite": 2253.65,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 780.21,
+    "cout_3_ans_promo_deduite": 2340.63,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -5378,6 +5367,17 @@
     "cout_annuel": 784.37,
     "cout_annuel_promo_deduite": 784.37,
     "cout_3_ans_promo_deduite": 2353.11,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 784.55,
+    "cout_annuel_promo_deduite": 784.55,
+    "cout_3_ans_promo_deduite": 2353.65,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5785,9 +5785,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1141.34,
-    "cout_annuel_promo_deduite": 1041.34,
-    "cout_3_ans_promo_deduite": 3324.01,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1141.34,
+    "cout_3_ans_promo_deduite": 3424.01,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -5796,9 +5796,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1149.15,
-    "cout_annuel_promo_deduite": 1049.15,
-    "cout_3_ans_promo_deduite": 3347.45,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1149.15,
+    "cout_3_ans_promo_deduite": 3447.45,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -6216,9 +6216,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1773.31,
-    "cout_annuel_promo_deduite": 1673.31,
-    "cout_3_ans_promo_deduite": 5219.94,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1773.31,
+    "cout_3_ans_promo_deduite": 5319.94,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -6227,9 +6227,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1787.2,
-    "cout_annuel_promo_deduite": 1687.2,
-    "cout_3_ans_promo_deduite": 5261.6,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1787.2,
+    "cout_3_ans_promo_deduite": 5361.6,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -6647,20 +6647,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 825.09,
-    "cout_annuel_promo_deduite": 725.09,
-    "cout_3_ans_promo_deduite": 2375.27,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 829.43,
-    "cout_annuel_promo_deduite": 729.43,
-    "cout_3_ans_promo_deduite": 2388.29,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 825.09,
+    "cout_3_ans_promo_deduite": 2475.27,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -6671,6 +6660,17 @@
     "cout_annuel": 828.17,
     "cout_annuel_promo_deduite": 828.17,
     "cout_3_ans_promo_deduite": 2484.51,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 829.43,
+    "cout_annuel_promo_deduite": 829.43,
+    "cout_3_ans_promo_deduite": 2488.29,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7067,9 +7067,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1186.22,
-    "cout_annuel_promo_deduite": 1086.22,
-    "cout_3_ans_promo_deduite": 3458.65,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1186.22,
+    "cout_3_ans_promo_deduite": 3558.65,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -7078,9 +7078,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1194.03,
-    "cout_annuel_promo_deduite": 1094.03,
-    "cout_3_ans_promo_deduite": 3482.09,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1194.03,
+    "cout_3_ans_promo_deduite": 3582.09,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -7487,9 +7487,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1818.19,
-    "cout_annuel_promo_deduite": 1718.19,
-    "cout_3_ans_promo_deduite": 5354.58,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1818.19,
+    "cout_3_ans_promo_deduite": 5454.58,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -7498,9 +7498,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1832.08,
-    "cout_annuel_promo_deduite": 1732.08,
-    "cout_3_ans_promo_deduite": 5396.24,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1832.08,
+    "cout_3_ans_promo_deduite": 5496.24,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -7907,20 +7907,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 920.97,
-    "cout_annuel_promo_deduite": 820.97,
-    "cout_3_ans_promo_deduite": 2662.91,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 925.31,
-    "cout_annuel_promo_deduite": 825.31,
-    "cout_3_ans_promo_deduite": 2675.93,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 920.97,
+    "cout_3_ans_promo_deduite": 2762.91,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -7931,6 +7920,17 @@
     "cout_annuel": 921.17,
     "cout_annuel_promo_deduite": 921.17,
     "cout_3_ans_promo_deduite": 2763.51,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 925.31,
+    "cout_annuel_promo_deduite": 925.31,
+    "cout_3_ans_promo_deduite": 2775.93,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8327,9 +8327,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1282.1,
-    "cout_annuel_promo_deduite": 1182.1,
-    "cout_3_ans_promo_deduite": 3746.29,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1282.1,
+    "cout_3_ans_promo_deduite": 3846.29,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -8338,9 +8338,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1289.91,
-    "cout_annuel_promo_deduite": 1189.91,
-    "cout_3_ans_promo_deduite": 3769.73,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1289.91,
+    "cout_3_ans_promo_deduite": 3869.73,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -8747,9 +8747,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1914.07,
-    "cout_annuel_promo_deduite": 1814.07,
-    "cout_3_ans_promo_deduite": 5642.22,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1914.07,
+    "cout_3_ans_promo_deduite": 5742.22,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -8758,9 +8758,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1927.96,
-    "cout_annuel_promo_deduite": 1827.96,
-    "cout_3_ans_promo_deduite": 5683.88,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1927.96,
+    "cout_3_ans_promo_deduite": 5783.88,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -9162,14 +9162,25 @@
   ],
   "30kVA_2500kWh": [
    {
+    "id": "dyneff-contrat-plus-hphc",
+    "fournisseur": "Dyneff",
+    "offre": "Contrat+ Électricité",
+    "option": "hphc",
+    "cout_annuel": 1006.73,
+    "cout_annuel_promo_deduite": 1006.73,
+    "cout_3_ans_promo_deduite": 3020.19,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1008.93,
-    "cout_annuel_promo_deduite": 908.93,
-    "cout_3_ans_promo_deduite": 2926.79,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1008.93,
+    "cout_3_ans_promo_deduite": 3026.79,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -9178,19 +9189,8 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1013.27,
-    "cout_annuel_promo_deduite": 913.27,
-    "cout_3_ans_promo_deduite": 2939.81,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "dyneff-contrat-plus-hphc",
-    "fournisseur": "Dyneff",
-    "offre": "Contrat+ Électricité",
-    "option": "hphc",
-    "cout_annuel": 1006.73,
-    "cout_annuel_promo_deduite": 1006.73,
-    "cout_3_ans_promo_deduite": 3020.19,
+    "cout_annuel_promo_deduite": 1013.27,
+    "cout_3_ans_promo_deduite": 3039.81,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9587,20 +9587,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1370.06,
-    "cout_annuel_promo_deduite": 1270.06,
-    "cout_3_ans_promo_deduite": 4010.17,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1377.87,
-    "cout_annuel_promo_deduite": 1277.87,
-    "cout_3_ans_promo_deduite": 4033.61,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1370.06,
+    "cout_3_ans_promo_deduite": 4110.17,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -9611,6 +9600,17 @@
     "cout_annuel": 1376.56,
     "cout_annuel_promo_deduite": 1376.56,
     "cout_3_ans_promo_deduite": 4129.69,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1377.87,
+    "cout_annuel_promo_deduite": 1377.87,
+    "cout_3_ans_promo_deduite": 4133.61,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10007,9 +10007,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 2002.03,
-    "cout_annuel_promo_deduite": 1902.03,
-    "cout_3_ans_promo_deduite": 5906.1,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 2002.03,
+    "cout_3_ans_promo_deduite": 6006.1,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -10018,9 +10018,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 2015.92,
-    "cout_annuel_promo_deduite": 1915.92,
-    "cout_3_ans_promo_deduite": 5947.76,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 2015.92,
+    "cout_3_ans_promo_deduite": 6047.76,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -10422,14 +10422,25 @@
   ],
   "36kVA_2500kWh": [
    {
+    "id": "dyneff-contrat-plus-hphc",
+    "fournisseur": "Dyneff",
+    "offre": "Contrat+ Électricité",
+    "option": "hphc",
+    "cout_annuel": 1092.77,
+    "cout_annuel_promo_deduite": 1092.77,
+    "cout_3_ans_promo_deduite": 3278.31,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "gaz-de-bordeaux-novafixe-bonus-hphc",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1097.97,
-    "cout_annuel_promo_deduite": 997.97,
-    "cout_3_ans_promo_deduite": 3193.91,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1097.97,
+    "cout_3_ans_promo_deduite": 3293.91,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -10438,19 +10449,8 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 1102.31,
-    "cout_annuel_promo_deduite": 1002.31,
-    "cout_3_ans_promo_deduite": 3206.93,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "dyneff-contrat-plus-hphc",
-    "fournisseur": "Dyneff",
-    "offre": "Contrat+ Électricité",
-    "option": "hphc",
-    "cout_annuel": 1092.77,
-    "cout_annuel_promo_deduite": 1092.77,
-    "cout_3_ans_promo_deduite": 3278.31,
+    "cout_annuel_promo_deduite": 1102.31,
+    "cout_3_ans_promo_deduite": 3306.93,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10847,20 +10847,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 1459.1,
-    "cout_annuel_promo_deduite": 1359.1,
-    "cout_3_ans_promo_deduite": 4277.29,
-    "promo_an1": 100.0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-bonus-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Bonus Élec",
-    "option": "base",
-    "cout_annuel": 1466.91,
-    "cout_annuel_promo_deduite": 1366.91,
-    "cout_3_ans_promo_deduite": 4300.73,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 1459.1,
+    "cout_3_ans_promo_deduite": 4377.29,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -10871,6 +10860,17 @@
     "cout_annuel": 1462.6,
     "cout_annuel_promo_deduite": 1462.6,
     "cout_3_ans_promo_deduite": 4387.81,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-bonus-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Bonus Élec",
+    "option": "base",
+    "cout_annuel": 1466.91,
+    "cout_annuel_promo_deduite": 1466.91,
+    "cout_3_ans_promo_deduite": 4400.73,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -11267,9 +11267,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "hphc",
     "cout_annuel": 2091.07,
-    "cout_annuel_promo_deduite": 1991.07,
-    "cout_3_ans_promo_deduite": 6173.22,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 2091.07,
+    "cout_3_ans_promo_deduite": 6273.22,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {
@@ -11278,9 +11278,9 @@
     "offre": "Novafixe Bonus Élec",
     "option": "base",
     "cout_annuel": 2104.96,
-    "cout_annuel_promo_deduite": 2004.96,
-    "cout_3_ans_promo_deduite": 6214.88,
-    "promo_an1": 100.0,
+    "cout_annuel_promo_deduite": 2104.96,
+    "cout_3_ans_promo_deduite": 6314.88,
+    "promo_an1": 0,
     "verification": "confirme"
    },
    {

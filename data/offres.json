@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-11-30",
+  "mis_a_jour_le": "2026-12-01",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -2418,7 +2418,8 @@
    "notes": [
     "Grille officielle applicable au 12/08/2026 (identique au relevé précédent).",
     "Prix HT abonnement et kWh bloqués 2 ans ; taxes et TURPE peuvent évoluer.",
-    "Dans la grille, les prix du kWh sont dans des cellules fusionnées : un prix pour 3 kVA (1 à 5 kVA), un pour 6 kVA, un pour 9 à 36 kVA. Lecture à revérifier sur le PDF si besoin."
+    "Dans la grille, les prix du kWh sont dans des cellules fusionnées : un prix pour 3 kVA (1 à 5 kVA), un pour 6 kVA, un pour 9 à 36 kVA. Lecture à revérifier sur le PDF si besoin.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -2768,17 +2769,7 @@
      }
     }
    ],
-   "promotions": [
-    {
-     "description": "100 € TTC offerts la première année",
-     "valeur_an1_eur": 100,
-     "type": "bonus_facture",
-     "nouveaux_clients": true,
-     "date_fin": "2026-11-30",
-     "conditions": "Souscription du 01/10 au 30/11/2026, France métropolitaine hors Corse, toujours client au 11e mois, non cumulable avec le parrainage. Revérifiée le 30/10/2026.",
-     "source": "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite/offre-electricite-prix-fixe-bonus"
-    }
-   ],
+   "promotions": [],
    "avantages": [],
    "verification": "confirme",
    "sources": [
@@ -2804,7 +2795,9 @@
     }
    ],
    "notes": [
-    "Valeurs confirmées à la main le 30/10/2026 ; l'autre relevé d'un comparateur (Base 0,1805 €) est écarté."
+    "Valeurs confirmées à la main le 30/10/2026 ; l'autre relevé d'un comparateur (Base 0,1805 €) est écarté.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3016,17 +3009,7 @@
      }
     }
    ],
-   "promotions": [
-    {
-     "description": "100 € TTC offerts la première année",
-     "valeur_an1_eur": 100,
-     "type": "bonus_facture",
-     "nouveaux_clients": true,
-     "date_fin": "2026-11-30",
-     "conditions": "Souscription du 01/10 au 30/11/2026, France métropolitaine hors Corse, toujours client au 11e mois, non cumulable avec le parrainage. Revérifiée le 30/10/2026.",
-     "source": "https://www.gazdebordeaux.fr/nos-offres-d-energie/electricite/offre-electricite-prix-fixe-bonus"
-    }
-   ],
+   "promotions": [],
    "avantages": [],
    "verification": "confirme",
    "sources": [
@@ -3052,7 +3035,9 @@
     }
    ],
    "notes": [
-    "Valeurs confirmées à la main le 30/10/2026 ; l'autre relevé d'un comparateur (HP 0,1929 / HC 0,1442 €) est écarté."
+    "Valeurs confirmées à la main le 30/10/2026 ; l'autre relevé d'un comparateur (HP 0,1929 / HC 0,1442 €) est écarté.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3267,7 +3252,8 @@
    ],
    "notes": [
     "Grille officielle du 30/09/2026 : puissances de 3 à 12 kVA seulement.",
-    "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu."
+    "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3335,7 +3321,8 @@
    "notes": [
     "Grille officielle du 30/09/2026 : puissances de 6 à 12 kVA seulement.",
     "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu.",
-    "Ancien relevé d'un comparateur (HP 0,1977 / HC 0,1455 €, abonnement 15,69 €) écarté."
+    "Ancien relevé d'un comparateur (HP 0,1977 / HC 0,1455 €, abonnement 15,69 €) écarté.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3687,7 +3674,8 @@
     }
    ],
    "notes": [
-    "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois)."
+    "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois).",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3803,7 +3791,8 @@
    ],
    "notes": [
     "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois).",
-    "Ancien relevé arrondi (HP 0,1965 / HC 0,1467 €) remplacé par les prix exacts."
+    "Ancien relevé arrondi (HP 0,1965 / HC 0,1467 €) remplacé par les prix exacts.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5696,7 +5685,8 @@
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
@@ -5919,7 +5909,8 @@
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
