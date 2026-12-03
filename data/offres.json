@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-02",
+  "mis_a_jour_le": "2026-12-03",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -3045,7 +3045,8 @@
    "notes": [
     "Valeurs confirmées à la main le 30/10/2026 ; l'autre relevé d'un comparateur (HP 0,1929 / HC 0,1442 €) est écarté.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée."
+    "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3261,7 +3262,8 @@
    "notes": [
     "Grille officielle du 30/09/2026 : puissances de 3 à 12 kVA seulement.",
     "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu.",
-    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3330,7 +3332,8 @@
     "Grille officielle du 30/09/2026 : puissances de 6 à 12 kVA seulement.",
     "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu.",
     "Ancien relevé d'un comparateur (HP 0,1977 / HC 0,1455 €, abonnement 15,69 €) écarté.",
-    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3683,7 +3686,8 @@
    ],
    "notes": [
     "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois).",
-    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité."
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3800,7 +3804,8 @@
    "notes": [
     "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois).",
     "Ancien relevé arrondi (HP 0,1965 / HC 0,1467 €) remplacé par les prix exacts.",
-    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité."
+    "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4160,7 +4165,8 @@
    ],
    "notes": [
     "Fiche officielle applicable au 14/09/2026 : abonnement = Tarif Bleu, kWh HT = Tarif Bleu HT − 5 %. Les prix TTC recalculés à partir de cette règle (accise 30,62 €/MWh, TVA 20 %) correspondent exactement aux prix affichés.",
-    "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an."
+    "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4274,7 +4280,8 @@
    ],
    "notes": [
     "Fiche officielle applicable au 14/09/2026 : abonnement = Tarif Bleu, kWh HT = Tarif Bleu HT − 5 %. Les prix TTC recalculés à partir de cette règle (accise 30,62 €/MWh, TVA 20 %) correspondent exactement aux prix affichés.",
-    "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an."
+    "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4373,7 +4380,8 @@
     }
    ],
    "notes": [
-    "Grille officielle applicable au 01/09/2026 pour les nouvelles souscriptions. Prix fixe 1 an."
+    "Grille officielle applicable au 01/09/2026 pour les nouvelles souscriptions. Prix fixe 1 an.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5695,7 +5703,8 @@
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
@@ -5920,7 +5929,8 @@
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-24"
   },
