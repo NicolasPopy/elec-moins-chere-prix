@@ -2,7 +2,6 @@
 
 ## 2026-12-03
 - Aucun changement de prix.
-
 ## 2026-12-02
 - Aucun changement de prix.
 ## 2026-12-01
