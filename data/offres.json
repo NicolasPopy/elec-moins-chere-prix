@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-07",
+  "mis_a_jour_le": "2026-12-08",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -2196,6 +2196,16 @@
      "url": "https://octopusenergy.fr/octosaisons-gp",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/octopus-energy/tarifs/octosaisons",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://www.fournisseurs-electricite.com/fournisseurs/octopus-energy/tarifs/octosaisons",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -2203,9 +2213,10 @@
     "Nouveaux clients : le contrat démarre sur OctoTempo puis bascule sur OctoSaisons 24 à 48 h après l'activation.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : Selectra (grille relevée le 03/11/2026, abonnements 3 à 36 kVA) et fournisseurs-electricite.com (tarifs vérifiés le 04/12, 6 kVA) confirment tous les prix enregistrés. Aucune promotion."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-08",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -2313,7 +2324,8 @@
     "Dans la grille, les prix du kWh sont dans des cellules fusionnées : un prix pour 3 kVA (1 à 5 kVA), un pour 6 kVA, un pour 9 à 36 kVA. Lecture à revérifier sur le PDF si besoin.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : non revérifiée (pages dédiées des comparateurs redirigées vers la fiche générale Octopus, grille introuvable) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -2433,6 +2445,11 @@
      "url": "https://a.storyblok.com/f/151412/x/d505811345/grille-tarifaire-ecofixe-aout-26-hphc.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/octopus-energy/tarifs",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -2441,9 +2458,10 @@
     "Dans la grille, les prix du kWh sont dans des cellules fusionnées : un prix pour 3 kVA (1 à 5 kVA), un pour 6 kVA, un pour 9 à 36 kVA. Lecture à revérifier sur le PDF si besoin.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : les pages dédiées de Selectra et fournisseurs-electricite.com renvoient désormais vers la fiche générale Octopus. Le catalogue Selectra (prix du 03/11/2026) liste « OctoEco Fixe », option 2 saisons HP/HC, avec en 9 kVA exactement les prix enregistrés (0,2461 / 0,1809 / 0,1876 / 0,1405 ; abonnement 238,56 €/an). Confirmation partielle (9 kVA) ; autres puissances inchangées. L'offre semble renommée « OctoEco Fixe »."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-08",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -3276,6 +3294,11 @@
      "url": "https://www.totalenergies.fr/fileadmin/Digital/Groupe/PDF/Documents_contractuels/Particuliers/Tarifs_TotalEnergies/fr/grille-tarifaire-access-particuliers.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://www.totalenergies.fr/fileadmin/Digital/Groupe/PDF/Documents_contractuels/Particuliers/Tarifs_TotalEnergies/fr/grille-tarifaire-access-particuliers.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -3283,9 +3306,10 @@
     "Prix affichés remise de 10 % HT incluse : réservée aux nouvelles souscriptions en ligne, France métropolitaine hors Corse, non cumulable. Sans la remise, les prix sont ceux du Tarif Bleu.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : grille officielle datée du 1er décembre 2026 relue : prix TTC 3 à 12 kVA identiques à ceux enregistrés (remise -10 % HT sur le kWh pendant 3 ans, souscription en ligne). La grille affiche aussi 13 à 36 kVA, non ajoutés car l'extraction du PDF est incertaine pour ces puissances (abonnements incohérents entre lignes). Aucune promotion. Vérification manuelle conservée (prix inchangés)."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-08",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -3346,6 +3370,11 @@
      "url": "https://www.totalenergies.fr/fileadmin/Digital/Groupe/PDF/Documents_contractuels/Particuliers/Tarifs_TotalEnergies/fr/grille-tarifaire-access-particuliers.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://www.totalenergies.fr/fileadmin/Digital/Groupe/PDF/Documents_contractuels/Particuliers/Tarifs_TotalEnergies/fr/grille-tarifaire-access-particuliers.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -3354,9 +3383,10 @@
     "Ancien relevé d'un comparateur (HP 0,1977 / HC 0,1455 €, abonnement 15,69 €) écarté.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : grille officielle datée du 1er décembre 2026 relue : prix TTC 3 à 12 kVA identiques à ceux enregistrés (remise -10 % HT sur le kWh pendant 3 ans, souscription en ligne). La grille affiche aussi 13 à 36 kVA, non ajoutés car l'extraction du PDF est incertaine pour ces puissances (abonnements incohérents entre lignes). Aucune promotion. Vérification manuelle conservée (prix inchangés)."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-08",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -4309,216 +4339,6 @@
     "par": "Nicolas",
     "le": "2026-10-30",
     "commentaire": "Grille et fiche descriptive officielles Essentielle Verte applicables au 14/09/2026."
-   }
-  },
-  {
-   "id": "alterna-fixe-1-an-base",
-   "fournisseur": "alterna",
-   "offre": "Mon électricité française – Fixe 1 an",
-   "option": "base",
-   "type_prix": "fixe",
-   "duree_prix_garanti_mois": 12,
-   "indexation": null,
-   "energie_verte": {
-    "niveau": "standard",
-    "detail": "Garanties d'origine de producteurs renouvelables français (éolien, hydraulique, solaire)"
-   },
-   "engagement": "sans engagement",
-   "plages_horaires": null,
-   "grille": [
-    {
-     "kva": 3,
-     "abonnement_mois": 13.93,
-     "prix_kwh": {
-      "base": 0.1919
-     }
-    },
-    {
-     "kva": 6,
-     "abonnement_mois": 17.66,
-     "prix_kwh": {
-      "base": 0.1919
-     }
-    },
-    {
-     "kva": 9,
-     "abonnement_mois": 22.28,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 12,
-     "abonnement_mois": 26.16,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 15,
-     "abonnement_mois": 29.8,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 18,
-     "abonnement_mois": 33.54,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 24,
-     "abonnement_mois": 41.54,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 30,
-     "abonnement_mois": 48.87,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    },
-    {
-     "kva": 36,
-     "abonnement_mois": 56.28,
-     "prix_kwh": {
-      "base": 0.1904
-     }
-    }
-   ],
-   "promotions": [],
-   "avantages": [],
-   "verification": "confirme",
-   "sources": [
-    {
-     "url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dfff5bf0ec34b3f09655_DOC%20GT%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20010926.pdf",
-     "type": "officiel",
-     "consulte_le": "2026-10-30"
-    }
-   ],
-   "notes": [
-    "Grille officielle applicable au 01/09/2026 pour les nouvelles souscriptions. Prix fixe 1 an.",
-    "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
-   ],
-   "derniere_verif": "2026-10-30",
-   "verification_manuelle": {
-    "par": "Nicolas",
-    "le": "2026-10-30",
-    "commentaire": "Grille tarifaire officielle Alterna applicable au 01/09/2026."
-   }
-  },
-  {
-   "id": "alterna-fixe-1-an-hphc",
-   "fournisseur": "alterna",
-   "offre": "Mon électricité française – Fixe 1 an",
-   "option": "hphc",
-   "type_prix": "fixe",
-   "duree_prix_garanti_mois": 12,
-   "indexation": null,
-   "energie_verte": {
-    "niveau": "standard",
-    "detail": "Garanties d'origine de producteurs renouvelables français (éolien, hydraulique, solaire)"
-   },
-   "engagement": "sans engagement",
-   "plages_horaires": "Créneau d'heures creuses fixé par Enedis pour chaque compteur (8 h/jour, voir programmationHoraireHC).",
-   "grille": [
-    {
-     "kva": 3,
-     "abonnement_mois": 13.93,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 6,
-     "abonnement_mois": 17.66,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 9,
-     "abonnement_mois": 22.56,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 12,
-     "abonnement_mois": 26.53,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 15,
-     "abonnement_mois": 30.26,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 18,
-     "abonnement_mois": 34.1,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 24,
-     "abonnement_mois": 42.28,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 30,
-     "abonnement_mois": 49.8,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    },
-    {
-     "kva": 36,
-     "abonnement_mois": 57.39,
-     "prix_kwh": {
-      "hp": 0.2054,
-      "hc": 0.1528
-     }
-    }
-   ],
-   "promotions": [],
-   "avantages": [],
-   "verification": "confirme",
-   "sources": [
-    {
-     "url": "https://cdn.prod.website-files.com/615af985c108852be8901cfa/6ac8dfff5bf0ec34b3f09655_DOC%20GT%20Mon%20e%CC%81lectricite%CC%81%20franc%CC%A7aise%20010926.pdf",
-     "type": "officiel",
-     "consulte_le": "2026-10-30"
-    }
-   ],
-   "notes": [
-    "Grille officielle applicable au 01/09/2026 pour les nouvelles souscriptions. Prix fixe 1 an.",
-    "Option heures creuses disponible dès 3 kVA.",
-    "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
-   ],
-   "derniere_verif": "2026-10-30",
-   "verification_manuelle": {
-    "par": "Nicolas",
-    "le": "2026-10-30",
-    "commentaire": "Grille tarifaire officielle Alterna applicable au 01/09/2026."
    }
   },
   {
@@ -5709,6 +5529,21 @@
      "url": "https://www.jechange.fr/energie/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-11-24"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -5737,9 +5572,10 @@
     "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées, conflit maintenu.",
     "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-11-24"
+   "derniere_verif": "2026-12-08"
   },
   {
    "id": "happ-e-1-an-hphc",
@@ -5939,6 +5775,21 @@
      "url": "https://www.jechange.fr/energie/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-11-24"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-08"
     }
    ],
    "notes": [
@@ -5967,9 +5818,10 @@
     "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées, conflit maintenu.",
     "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-11-24"
+   "derniere_verif": "2026-12-08"
   },
   {
    "id": "engie-elec-reference-3-ans-base",

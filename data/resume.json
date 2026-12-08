@@ -1,5 +1,5 @@
 {
- "mis_a_jour_le": "2026-12-07",
+ "mis_a_jour_le": "2026-12-08",
  "hypotheses": {
   "part_heures_creuses_hphc": 0.32,
   "consommations_kwh": [
@@ -221,17 +221,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 638.58,
-    "cout_annuel_promo_deduite": 638.58,
-    "cout_3_ans_promo_deduite": 1915.74,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "alpiq-horizon-base",
     "fournisseur": "Alpiq",
     "offre": "Électricité Horizon",
@@ -272,17 +261,6 @@
     "cout_annuel": 645.81,
     "cout_annuel_promo_deduite": 645.81,
     "cout_3_ans_promo_deduite": 1937.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 646.91,
-    "cout_annuel_promo_deduite": 646.91,
-    "cout_3_ans_promo_deduite": 1940.73,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -564,17 +542,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1015.72,
-    "cout_annuel_promo_deduite": 1015.72,
-    "cout_3_ans_promo_deduite": 3047.15,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-tarif-bleu-hphc",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
@@ -582,17 +549,6 @@
     "cout_annuel": 1029.83,
     "cout_annuel_promo_deduite": 1029.83,
     "cout_3_ans_promo_deduite": 3089.48,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1030.71,
-    "cout_annuel_promo_deduite": 1030.71,
-    "cout_3_ans_promo_deduite": 3092.13,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -896,17 +852,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1675.7,
-    "cout_annuel_promo_deduite": 1675.7,
-    "cout_3_ans_promo_deduite": 5027.11,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "gaz-de-bordeaux-novafixe-base",
     "fournisseur": "Gaz de Bordeaux",
     "offre": "Novafixe Élec",
@@ -947,17 +892,6 @@
     "cout_annuel": 1691.86,
     "cout_annuel_promo_deduite": 1691.86,
     "cout_3_ans_promo_deduite": 5075.59,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1702.36,
-    "cout_annuel_promo_deduite": 1702.36,
-    "cout_3_ans_promo_deduite": 5107.08,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1393,17 +1327,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 683.34,
-    "cout_annuel_promo_deduite": 683.34,
-    "cout_3_ans_promo_deduite": 2050.02,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "engie-elec-reference-3-ans-base",
     "fournisseur": "Engie",
     "offre": "Elec Référence 3 ans",
@@ -1455,17 +1378,6 @@
     "cout_annuel": 690.57,
     "cout_annuel_promo_deduite": 690.57,
     "cout_3_ans_promo_deduite": 2071.71,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 691.67,
-    "cout_annuel_promo_deduite": 691.67,
-    "cout_3_ans_promo_deduite": 2075.01,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1835,17 +1747,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1060.48,
-    "cout_annuel_promo_deduite": 1060.48,
-    "cout_3_ans_promo_deduite": 3181.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "alpiq-horizon-hphc",
     "fournisseur": "Alpiq",
     "offre": "Électricité Horizon",
@@ -1864,17 +1765,6 @@
     "cout_annuel": 1074.59,
     "cout_annuel_promo_deduite": 1074.59,
     "cout_3_ans_promo_deduite": 3223.76,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1075.47,
-    "cout_annuel_promo_deduite": 1075.47,
-    "cout_3_ans_promo_deduite": 3226.41,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2266,17 +2156,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1720.46,
-    "cout_annuel_promo_deduite": 1720.46,
-    "cout_3_ans_promo_deduite": 5161.39,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -2317,17 +2196,6 @@
     "cout_annuel": 1736.62,
     "cout_annuel_promo_deduite": 1736.62,
     "cout_3_ans_promo_deduite": 5209.87,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1747.12,
-    "cout_annuel_promo_deduite": 1747.12,
-    "cout_3_ans_promo_deduite": 5241.36,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2873,28 +2741,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 742.14,
-    "cout_annuel_promo_deduite": 742.14,
-    "cout_3_ans_promo_deduite": 2226.42,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 743.36,
-    "cout_annuel_promo_deduite": 743.36,
-    "cout_3_ans_promo_deduite": 2230.08,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "ekwateur-hphc",
     "fournisseur": "Ekwateur",
     "offre": "Électricité 100 % renouvelable",
@@ -3260,17 +3106,6 @@
     "verification": "source_unique"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1119.28,
-    "cout_annuel_promo_deduite": 1119.28,
-    "cout_3_ans_promo_deduite": 3357.83,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-tarif-bleu-hphc",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
@@ -3278,17 +3113,6 @@
     "cout_annuel": 1122.83,
     "cout_annuel_promo_deduite": 1122.83,
     "cout_3_ans_promo_deduite": 3368.48,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1124.16,
-    "cout_annuel_promo_deduite": 1124.16,
-    "cout_3_ans_promo_deduite": 3372.48,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3691,17 +3515,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1779.26,
-    "cout_annuel_promo_deduite": 1779.26,
-    "cout_3_ans_promo_deduite": 5337.79,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -3709,17 +3522,6 @@
     "cout_annuel": 1788.22,
     "cout_annuel_promo_deduite": 1788.22,
     "cout_3_ans_promo_deduite": 5364.67,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1790.56,
-    "cout_annuel_promo_deduite": 1790.56,
-    "cout_3_ans_promo_deduite": 5371.68,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4265,28 +4067,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 789.78,
-    "cout_annuel_promo_deduite": 789.78,
-    "cout_3_ans_promo_deduite": 2369.34,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 789.92,
-    "cout_annuel_promo_deduite": 789.92,
-    "cout_3_ans_promo_deduite": 2369.76,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "ekwateur-hphc",
     "fournisseur": "Ekwateur",
     "offre": "Électricité 100 % renouvelable",
@@ -4652,17 +4432,6 @@
     "verification": "source_unique"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1166.92,
-    "cout_annuel_promo_deduite": 1166.92,
-    "cout_3_ans_promo_deduite": 3500.75,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-tarif-bleu-hphc",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
@@ -4670,17 +4439,6 @@
     "cout_annuel": 1169.39,
     "cout_annuel_promo_deduite": 1169.39,
     "cout_3_ans_promo_deduite": 3508.16,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1170.72,
-    "cout_annuel_promo_deduite": 1170.72,
-    "cout_3_ans_promo_deduite": 3512.16,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5083,17 +4841,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1826.9,
-    "cout_annuel_promo_deduite": 1826.9,
-    "cout_3_ans_promo_deduite": 5480.71,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -5101,17 +4848,6 @@
     "cout_annuel": 1835.86,
     "cout_annuel_promo_deduite": 1835.86,
     "cout_3_ans_promo_deduite": 5507.59,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1837.12,
-    "cout_annuel_promo_deduite": 1837.12,
-    "cout_3_ans_promo_deduite": 5511.36,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5635,28 +5371,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 833.6,
-    "cout_annuel_promo_deduite": 833.6,
-    "cout_3_ans_promo_deduite": 2500.8,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 834.54,
-    "cout_annuel_promo_deduite": 834.54,
-    "cout_3_ans_promo_deduite": 2503.62,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-fixe-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Fixe",
@@ -5989,17 +5703,6 @@
     "verification": "source_unique"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1211.68,
-    "cout_annuel_promo_deduite": 1211.68,
-    "cout_3_ans_promo_deduite": 3635.03,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-tarif-bleu-hphc",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
@@ -6007,17 +5710,6 @@
     "cout_annuel": 1213.07,
     "cout_annuel_promo_deduite": 1213.07,
     "cout_3_ans_promo_deduite": 3639.2,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1214.4,
-    "cout_annuel_promo_deduite": 1214.4,
-    "cout_3_ans_promo_deduite": 3643.2,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6387,17 +6079,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1871.66,
-    "cout_annuel_promo_deduite": 1871.66,
-    "cout_3_ans_promo_deduite": 5614.99,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -6405,17 +6086,6 @@
     "cout_annuel": 1880.62,
     "cout_annuel_promo_deduite": 1880.62,
     "cout_3_ans_promo_deduite": 5641.87,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1880.8,
-    "cout_annuel_promo_deduite": 1880.8,
-    "cout_3_ans_promo_deduite": 5642.4,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6917,28 +6587,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 878.48,
-    "cout_annuel_promo_deduite": 878.48,
-    "cout_3_ans_promo_deduite": 2635.44,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 880.62,
-    "cout_annuel_promo_deduite": 880.62,
-    "cout_3_ans_promo_deduite": 2641.86,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-fixe-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Fixe",
@@ -7260,17 +6908,6 @@
     "verification": "source_unique"
    },
    {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1257.76,
-    "cout_annuel_promo_deduite": 1257.76,
-    "cout_3_ans_promo_deduite": 3773.27,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-tarif-bleu-hphc",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
@@ -7278,17 +6915,6 @@
     "cout_annuel": 1257.95,
     "cout_annuel_promo_deduite": 1257.95,
     "cout_3_ans_promo_deduite": 3773.84,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1259.28,
-    "cout_annuel_promo_deduite": 1259.28,
-    "cout_3_ans_promo_deduite": 3777.84,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7643,28 +7269,6 @@
     "cout_annuel": 1900.88,
     "cout_annuel_promo_deduite": 1900.88,
     "cout_3_ans_promo_deduite": 5702.64,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1917.74,
-    "cout_annuel_promo_deduite": 1917.74,
-    "cout_3_ans_promo_deduite": 5753.23,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1925.68,
-    "cout_annuel_promo_deduite": 1925.68,
-    "cout_3_ans_promo_deduite": 5777.04,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8177,28 +7781,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 974.48,
-    "cout_annuel_promo_deduite": 974.48,
-    "cout_3_ans_promo_deduite": 2923.44,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 978.78,
-    "cout_annuel_promo_deduite": 978.78,
-    "cout_3_ans_promo_deduite": 2936.34,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-fixe-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Fixe",
@@ -8527,28 +8109,6 @@
     "cout_annuel": 1353.95,
     "cout_annuel_promo_deduite": 1353.95,
     "cout_3_ans_promo_deduite": 4061.84,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1355.28,
-    "cout_annuel_promo_deduite": 1355.28,
-    "cout_3_ans_promo_deduite": 4065.84,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1355.92,
-    "cout_annuel_promo_deduite": 1355.92,
-    "cout_3_ans_promo_deduite": 4067.75,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8903,28 +8463,6 @@
     "cout_annuel": 1998.11,
     "cout_annuel_promo_deduite": 1998.11,
     "cout_3_ans_promo_deduite": 5994.34,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 2015.9,
-    "cout_annuel_promo_deduite": 2015.9,
-    "cout_3_ans_promo_deduite": 6047.71,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 2021.68,
-    "cout_annuel_promo_deduite": 2021.68,
-    "cout_3_ans_promo_deduite": 6065.04,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9448,17 +8986,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1062.44,
-    "cout_annuel_promo_deduite": 1062.44,
-    "cout_3_ans_promo_deduite": 3187.32,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-fixe-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Fixe",
@@ -9466,17 +8993,6 @@
     "cout_annuel": 1068.91,
     "cout_annuel_promo_deduite": 1068.91,
     "cout_3_ans_promo_deduite": 3206.73,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1069.02,
-    "cout_annuel_promo_deduite": 1069.02,
-    "cout_3_ans_promo_deduite": 3207.06,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9787,28 +9303,6 @@
     "cout_annuel": 1441.91,
     "cout_annuel_promo_deduite": 1441.91,
     "cout_3_ans_promo_deduite": 4325.72,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1443.24,
-    "cout_annuel_promo_deduite": 1443.24,
-    "cout_3_ans_promo_deduite": 4329.72,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1446.16,
-    "cout_annuel_promo_deduite": 1446.16,
-    "cout_3_ans_promo_deduite": 4338.47,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10163,28 +9657,6 @@
     "cout_annuel": 2088.35,
     "cout_annuel_promo_deduite": 2088.35,
     "cout_3_ans_promo_deduite": 6265.06,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 2106.14,
-    "cout_annuel_promo_deduite": 2106.14,
-    "cout_3_ans_promo_deduite": 6318.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 2109.64,
-    "cout_annuel_promo_deduite": 2109.64,
-    "cout_3_ans_promo_deduite": 6328.92,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10708,17 +10180,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1151.36,
-    "cout_annuel_promo_deduite": 1151.36,
-    "cout_3_ans_promo_deduite": 3454.08,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-fixe-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Fixe",
@@ -10726,17 +10187,6 @@
     "cout_annuel": 1157.83,
     "cout_annuel_promo_deduite": 1157.83,
     "cout_3_ans_promo_deduite": 3473.49,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1160.1,
-    "cout_annuel_promo_deduite": 1160.1,
-    "cout_3_ans_promo_deduite": 3480.3,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -11051,17 +10501,6 @@
     "verification": "confirme"
    },
    {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 1532.16,
-    "cout_annuel_promo_deduite": 1532.16,
-    "cout_3_ans_promo_deduite": 4596.48,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "alpiq-horizon-base",
     "fournisseur": "Alpiq",
     "offre": "Électricité Horizon",
@@ -11071,17 +10510,6 @@
     "cout_3_ans_promo_deduite": 4608.63,
     "promo_an1": 0,
     "verification": "source_unique"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 1537.24,
-    "cout_annuel_promo_deduite": 1537.24,
-    "cout_3_ans_promo_deduite": 4611.71,
-    "promo_an1": 0,
-    "verification": "confirme"
    },
    {
     "id": "edf-tarif-bleu-base",
@@ -11434,28 +10862,6 @@
     "cout_annuel": 2192.86,
     "cout_annuel_promo_deduite": 2192.86,
     "cout_3_ans_promo_deduite": 6578.59,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-hphc",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "hphc",
-    "cout_annuel": 2197.22,
-    "cout_annuel_promo_deduite": 2197.22,
-    "cout_3_ans_promo_deduite": 6591.67,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "alterna-fixe-1-an-base",
-    "fournisseur": "Alterna",
-    "offre": "Mon électricité française – Fixe 1 an",
-    "option": "base",
-    "cout_annuel": 2198.56,
-    "cout_annuel_promo_deduite": 2198.56,
-    "cout_3_ans_promo_deduite": 6595.68,
     "promo_an1": 0,
     "verification": "confirme"
    },
