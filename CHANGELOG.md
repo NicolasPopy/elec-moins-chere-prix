@@ -1,5 +1,8 @@
 # Évolution des prix
 
+## 2026-12-09
+- Aucun changement de prix.
+
 ## 2026-12-08
 - Offre retirée : `alterna-fixe-1-an-base`
 - Offre retirée : `alterna-fixe-1-an-hphc`
