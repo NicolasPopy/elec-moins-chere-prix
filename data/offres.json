@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-09",
+  "mis_a_jour_le": "2026-12-10",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -982,6 +982,16 @@
      "url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille-prix-zen-fixe.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html",
+     "type": "officiel",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/edf/tarifs/zen-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -991,9 +1001,10 @@
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : page officielle EDF (prix applicables au 01/10/2026) et Selectra (relevé du 01/12/2026) relues : grille identique, aucun changement, aucune promotion. Vérification manuelle conservée (source officielle inchangée)."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -1092,6 +1103,16 @@
      "url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/Grille-prix-zen-fixe.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://particulier.edf.fr/fr/accueil/electricite-gaz/zen-fixe.html",
+     "type": "officiel",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/edf/tarifs/zen-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -1102,9 +1123,10 @@
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : page officielle EDF (prix applicables au 01/10/2026) et Selectra (relevé du 01/12/2026) relues : grille identique, aucun changement, aucune promotion. Vérification manuelle conservée (source officielle inchangée)."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -1203,15 +1225,26 @@
      "url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/edf/tarifs/vert-electrique",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://www.fournisseurs-electricite.com/fournisseurs/edf/tarifs/vert-electrique",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
     "Grille officielle applicable au 15/09/2026 pour les nouvelles souscriptions.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : Selectra (relevé du 01/12/2026, dernière évolution au 15/09/2026) et fournisseurs-electricite.com (vérifié le 10/12/2026) relus : Base 0,2022 / 0,2007 €, HP 0,2206 €, HC 0,1543 €, abonnements identiques à la grille du 15/09/2026. Aucun changement, aucune promotion. Vérification manuelle conservée."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -1311,15 +1344,26 @@
      "url": "https://particulier.edf.fr/content/dam/2-Actifs/Documents/Offres/grille-prix-vert-electrique.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/edf/tarifs/vert-electrique",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://www.fournisseurs-electricite.com/fournisseurs/edf/tarifs/vert-electrique",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
     "Grille officielle applicable au 15/09/2026 : option heures creuses à partir de 6 kVA.",
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : Selectra (relevé du 01/12/2026, dernière évolution au 15/09/2026) et fournisseurs-electricite.com (vérifié le 10/12/2026) relus : Base 0,2022 / 0,2007 €, HP 0,2206 €, HC 0,1543 €, abonnements identiques à la grille du 15/09/2026. Aucun changement, aucune promotion. Vérification manuelle conservée."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -2318,6 +2362,11 @@
      "url": "https://a.storyblok.com/f/151412/x/f9e6edf063/grille-tarifaire-eco-fixe-aout-26-base.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://a.storyblok.com/f/151412/x/f9e6edf063/grille-tarifaire-eco-fixe-aout-26-base.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -2327,9 +2376,10 @@
     "30/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "08/12/2026 : non revérifiée (pages dédiées des comparateurs redirigées vers la fiche générale Octopus, grille introuvable) ; valeurs inchangées."
+    "08/12/2026 : non revérifiée (pages dédiées des comparateurs redirigées vers la fiche générale Octopus, grille introuvable) ; valeurs inchangées.",
+    "10/12/2026 : grille officielle « Eco fixe Base » applicable au 12/08/2026 relue : prix hiver/été et abonnements identiques, aucune grille plus récente trouvée. Une autre grille Eco Fixe du 03/08/2026 (prix unique 0,1984 / 0,1969 €) existe encore en ligne mais est antérieure ; non retenue. Aucune promotion hors parrainage. Vérification manuelle conservée."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -3741,7 +3791,8 @@
     "Grille officielle valable pour les souscriptions du 01/10/2026 au 16/11/2026, en ligne ou sur rappel. Abonnement publié en €/an (converti en €/mois).",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3860,7 +3911,8 @@
     "Ancien relevé arrondi (HP 0,1965 / HC 0,1467 €) remplacé par les prix exacts.",
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4222,7 +4274,8 @@
     "Fiche officielle applicable au 14/09/2026 : abonnement = Tarif Bleu, kWh HT = Tarif Bleu HT − 5 %. Les prix TTC recalculés à partir de cette règle (accise 30,62 €/MWh, TVA 20 %) correspondent exactement aux prix affichés.",
     "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4338,7 +4391,8 @@
     "Fiche officielle applicable au 14/09/2026 : abonnement = Tarif Bleu, kWh HT = Tarif Bleu HT − 5 %. Les prix TTC recalculés à partir de cette règle (accise 30,62 €/MWh, TVA 20 %) correspondent exactement aux prix affichés.",
     "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5076,6 +5130,11 @@
      "url": "https://www.mint-energie.com/wp-content/uploads/2026/10/MINT_ENERGIE_Fiche_Tarifs_27900_ONLINE_GREEN.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://www.fournisseurs-electricite.com/fournisseurs/mint-energie/tarifs/online-green-mint",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -5083,9 +5142,10 @@
     "Le prix de 0,1821 € relevé par un comparateur correspond à une autre offre Mint, non suivie pour l'instant.",
     "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : fournisseurs-electricite.com (notes vérifiées le 09/12/2026) redonne les prix 6 kVA de la grille du 20/10/2026 (Base 0,2164 € ; HP 0,2320 / HC 0,1711 € ; abonnement 15,86 / 16,05 €) : aucun changement. ATTENTION : cette page indique « Souscription suspendue », Selectra écrit que Mint « ne prend plus de nouveaux clients particuliers » et Kelwatt ne liste plus aucune offre particuliers Mint. Offre conservée pour l'instant (vérification manuelle de Nicolas, site officiel Mint non relu) : à confirmer sur mint-energie.com puis retirer si la souscription est bien fermée."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -5180,15 +5240,21 @@
      "url": "https://www.mint-energie.com/wp-content/uploads/2026/10/MINT_ENERGIE_Fiche_Tarifs_27900_ONLINE_GREEN.pdf",
      "type": "officiel",
      "consulte_le": "2026-10-30"
+    },
+    {
+     "url": "https://www.fournisseurs-electricite.com/fournisseurs/mint-energie/tarifs/online-green-mint",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
     "Grille officielle applicable au 20/10/2026 ; pas d'option HP/HC en 3 kVA.",
     "Ancienne valeur erronée (HP 0,1947 / HC 0,1455 €) corrigée.",
     "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "10/12/2026 : fournisseurs-electricite.com (notes vérifiées le 09/12/2026) redonne les prix 6 kVA de la grille du 20/10/2026 (Base 0,2164 € ; HP 0,2320 / HC 0,1711 € ; abonnement 15,86 / 16,05 €) : aucun changement. ATTENTION : cette page indique « Souscription suspendue », Selectra écrit que Mint « ne prend plus de nouveaux clients particuliers » et Kelwatt ne liste plus aucune offre particuliers Mint. Offre conservée pour l'instant (vérification manuelle de Nicolas, site officiel Mint non relu) : à confirmer sur mint-energie.com puis retirer si la souscription est bien fermée."
    ],
-   "derniere_verif": "2026-10-30",
+   "derniere_verif": "2026-12-10",
    "verification_manuelle": {
     "par": "Nicolas",
     "le": "2026-10-30",
@@ -5364,63 +5430,63 @@
      "kva": 3,
      "abonnement_mois": 11.87,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 6,
      "abonnement_mois": 15.46,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 9,
      "abonnement_mois": 19.06,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 12,
      "abonnement_mois": 22.65,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 15,
      "abonnement_mois": 26.25,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 18,
      "abonnement_mois": 29.84,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 24,
      "abonnement_mois": 37.03,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 30,
      "abonnement_mois": 44.22,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     },
     {
      "kva": 36,
      "abonnement_mois": 51.41,
      "prix_kwh": {
-      "base": 0.2273
+      "base": 0.2322
      }
     }
    ],
@@ -5552,6 +5618,21 @@
      "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -5582,9 +5663,10 @@
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : Base 0,16285 € HTT / 0,23216 € TTC. Le passage HTT → TTC avec meta.fiscalite (accise 0,0306, TVA 20 %) redonne exactement le TTC, ce qui valide la lecture. Base passée de 0,2273 à 0,2322 € (écart < 10 %, grille officielle prioritaire). Kelwatt (vérifié le 09/12) et Selectra (02/12) affichent encore 0,2273 €. Abonnements non lisibles dans le PDF : valeurs concordantes de Kelwatt et Selectra conservées (6 kVA 15,46 €/mois). Conflit maintenu tant que les comparateurs n'ont pas repris la grille du 01/12. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-12-08"
+   "derniere_verif": "2026-12-10"
   },
   {
    "id": "happ-e-1-an-hphc",
@@ -5602,7 +5684,7 @@
      "kva": 3,
      "abonnement_mois": 11.87,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5610,7 +5692,7 @@
      "kva": 6,
      "abonnement_mois": 15.46,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5618,7 +5700,7 @@
      "kva": 9,
      "abonnement_mois": 19.06,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5626,7 +5708,7 @@
      "kva": 12,
      "abonnement_mois": 22.65,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5634,7 +5716,7 @@
      "kva": 15,
      "abonnement_mois": 26.25,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5642,7 +5724,7 @@
      "kva": 18,
      "abonnement_mois": 29.84,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5650,7 +5732,7 @@
      "kva": 24,
      "abonnement_mois": 37.03,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5658,7 +5740,7 @@
      "kva": 30,
      "abonnement_mois": 44.22,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     },
@@ -5666,7 +5748,7 @@
      "kva": 36,
      "abonnement_mois": 51.41,
      "prix_kwh": {
-      "hp": 0.2402,
+      "hp": 0.2399,
       "hc": 0.1887
      }
     }
@@ -5799,6 +5881,21 @@
      "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-12-08"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-10"
     }
    ],
    "notes": [
@@ -5829,9 +5926,10 @@
     "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage.",
-    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : HP 0,16932 € HTT / 0,23993 € TTC, HC 0,14807 € HTT / 0,21443 € TTC (le calcul HTT → TTC avec meta.fiscalite redonne exactement ces TTC). HP passé de 0,2402 à 0,2399 €. HC officiel 0,2144 € contre 0,1887 € chez Kelwatt (09/12) et Selectra (02/12) : hausse de 13,6 %, non confirmée par une seconde source, ancienne valeur 0,1887 € conservée. Conflit maintenu. Abonnements non lisibles dans le PDF : valeurs concordantes des comparateurs conservées. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-12-08"
+   "derniere_verif": "2026-12-10"
   },
   {
    "id": "engie-elec-reference-3-ans-base",
@@ -5916,8 +6014,8 @@
      "type": "bonus_facture",
      "nouveaux_clients": true,
      "date_fin": "2026-12-20",
-     "conditions": "Bannière de la page Engie « jusqu'au 20 décembre » (100 € sur Élec Référence 3 ans, Gaz Référence 3 ans et Happy Week-End ; 200 € sur Duo Référence 3 ans), « 100 € offerts » aussi affiché par HelloWatt. Conditions détaillées non lues : réservé aux nouvelles souscriptions par hypothèse, à confirmer. Relevée le 20/11/2026, toujours affichée le 25/11/2026.",
-     "source": "https://particuliers.engie.fr/content/engie/particuliers/electricite/elec-reference.html"
+     "conditions": "Page promo Engie relue le 10/12/2026 : « Du 16 novembre au 20 décembre 2026 », 100 € TTC offerts pour la souscription à Elec Référence 3 ans, Gaz Référence 3 ans ou Happy Week-end (200 € pour Duo Référence 3 ans). Une participation par foyer (point de livraison), particuliers de métropole hors Corse, non cumulable, inscription sur le site de l'opération avant le 31/01/2027, prime versée sous 2 à 8 semaines si le contrat est toujours actif. La page ne précise pas si l'offre est réservée aux nouveaux clients.",
+     "source": "https://particuliers.engie.fr/promo-du-moment.html"
     }
    ],
    "avantages": [],
