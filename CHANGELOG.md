@@ -3,7 +3,6 @@
 ## 2026-12-10
 - `happ-e-1-an-base` base (6 kVA) : 0.2273 → 0.2322
 - `happ-e-1-an-hphc` hp (6 kVA) : 0.2402 → 0.2399
-
 ## 2026-12-09
 - Aucun changement de prix.
 ## 2026-12-08
