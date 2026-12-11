@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-10",
+  "mis_a_jour_le": "2026-12-11",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -2891,7 +2891,8 @@
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée.",
     "02/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3134,7 +3135,8 @@
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "01/12/2026 : promotion « 100 € TTC offerts la première année » retirée (date_fin 30/11/2026 dépassée). Commercialisation de l'offre Bonus après le 30/11 non vérifiée.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3792,7 +3794,8 @@
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr."
+    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3912,7 +3915,8 @@
     "01/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées. La grille relevée s'appliquait aux souscriptions du 01/10 au 16/11/2026 : une nouvelle grille est probablement en vigueur, à relire en priorité.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr."
+    "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4275,7 +4279,8 @@
     "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait."
+    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4392,7 +4397,8 @@
     "Réservée aux compteurs Linky. Autoproducteurs avec injection : supplément de 9,84 € HT par an.",
     "03/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait."
+    "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4916,7 +4922,8 @@
    "notes": [
     "Prix variable qui évolue chaque jour : la grille est un relevé du 30/10/2026 et le coût réel peut différer.",
     "Prix TTC relevés sur le site Ekwateur pour 6, 9 et 12 kVA (même prix du kWh). Les autres puissances ne sont pas encore relevées.",
-    "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5664,7 +5671,8 @@
     "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : Base 0,16285 € HTT / 0,23216 € TTC. Le passage HTT → TTC avec meta.fiscalite (accise 0,0306, TVA 20 %) redonne exactement le TTC, ce qui valide la lecture. Base passée de 0,2273 à 0,2322 € (écart < 10 %, grille officielle prioritaire). Kelwatt (vérifié le 09/12) et Selectra (02/12) affichent encore 0,2273 €. Abonnements non lisibles dans le PDF : valeurs concordantes de Kelwatt et Selectra conservées (6 kVA 15,46 €/mois). Conflit maintenu tant que les comparateurs n'ont pas repris la grille du 01/12. Aucune promotion hors parrainage."
+    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : Base 0,16285 € HTT / 0,23216 € TTC. Le passage HTT → TTC avec meta.fiscalite (accise 0,0306, TVA 20 %) redonne exactement le TTC, ce qui valide la lecture. Base passée de 0,2273 à 0,2322 € (écart < 10 %, grille officielle prioritaire). Kelwatt (vérifié le 09/12) et Selectra (02/12) affichent encore 0,2273 €. Abonnements non lisibles dans le PDF : valeurs concordantes de Kelwatt et Selectra conservées (6 kVA 15,46 €/mois). Conflit maintenu tant que les comparateurs n'ont pas repris la grille du 01/12. Aucune promotion hors parrainage.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
    ],
    "derniere_verif": "2026-12-10"
   },
@@ -5927,7 +5935,8 @@
     "07/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "08/12/2026 : Kelwatt (tarifs vérifiés le 07/12) et Selectra (relevé du 10/11) redonnent Base 0,2273 / HP 0,2402 / HC 0,1887 et les abonnements 3 à 36 kVA (6 kVA 15,46 €/mois). La grille officielle, désormais « prix en vigueur au 01/12/2026 », donne en lecture incertaine (extraction désordonnée) Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC, sans abonnement attribuable par puissance. Valeurs des comparateurs conservées, conflit maintenu. Aucune promotion hors parrainage.",
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : HP 0,16932 € HTT / 0,23993 € TTC, HC 0,14807 € HTT / 0,21443 € TTC (le calcul HTT → TTC avec meta.fiscalite redonne exactement ces TTC). HP passé de 0,2402 à 0,2399 €. HC officiel 0,2144 € contre 0,1887 € chez Kelwatt (09/12) et Selectra (02/12) : hausse de 13,6 %, non confirmée par une seconde source, ancienne valeur 0,1887 € conservée. Conflit maintenu. Abonnements non lisibles dans le PDF : valeurs concordantes des comparateurs conservées. Aucune promotion hors parrainage."
+    "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : HP 0,16932 € HTT / 0,23993 € TTC, HC 0,14807 € HTT / 0,21443 € TTC (le calcul HTT → TTC avec meta.fiscalite redonne exactement ces TTC). HP passé de 0,2402 à 0,2399 €. HC officiel 0,2144 € contre 0,1887 € chez Kelwatt (09/12) et Selectra (02/12) : hausse de 13,6 %, non confirmée par une seconde source, ancienne valeur 0,1887 € conservée. Conflit maintenu. Abonnements non lisibles dans le PDF : valeurs concordantes des comparateurs conservées. Aucune promotion hors parrainage.",
+    "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
    ],
    "derniere_verif": "2026-12-10"
   },
