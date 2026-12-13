@@ -669,33 +669,33 @@ ohm-serenite-fixe-base;OHM Énergie;OHM Sérénité Fixe 1 an;base;fixe;18;28.39
 ohm-serenite-fixe-base;OHM Énergie;OHM Sérénité Fixe 1 an;base;fixe;24;35.68;base;0.2212;confirme;2026-11-24
 ohm-serenite-fixe-base;OHM Énergie;OHM Sérénité Fixe 1 an;base;fixe;30;42.37;base;0.2212;confirme;2026-11-24
 ohm-serenite-fixe-base;OHM Énergie;OHM Sérénité Fixe 1 an;base;fixe;36;49.13;base;0.2212;confirme;2026-11-24
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;3;11.87;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;6;15.46;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;9;19.06;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;12;22.65;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;15;26.25;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;18;29.84;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;24;37.03;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;30;44.22;base;0.2322;conflit;2026-12-10
-happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;36;51.41;base;0.2322;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;3;11.87;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;3;11.87;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;6;15.46;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;6;15.46;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;9;19.06;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;9;19.06;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;12;22.65;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;12;22.65;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;15;26.25;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;15;26.25;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;18;29.84;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;18;29.84;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;24;37.03;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;24;37.03;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;30;44.22;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;30;44.22;hc;0.1887;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;36;51.41;hp;0.2399;conflit;2026-12-10
-happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;36;51.41;hc;0.1887;conflit;2026-12-10
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;3;11.87;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;6;15.46;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;9;19.06;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;12;22.65;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;15;26.25;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;18;29.84;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;24;37.03;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;30;44.22;base;0.2322;conflit;2026-12-13
+happ-e-1-an-base;Happ-e;Électricité 1 an;base;fixe;36;51.41;base;0.2322;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;3;11.87;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;3;11.87;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;6;15.46;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;6;15.46;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;9;19.06;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;9;19.06;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;12;22.65;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;12;22.65;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;15;26.25;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;15;26.25;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;18;29.84;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;18;29.84;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;24;37.03;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;24;37.03;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;30;44.22;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;30;44.22;hc;0.1887;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;36;51.41;hp;0.2399;conflit;2026-12-13
+happ-e-1-an-hphc;Happ-e;Électricité 1 an;hphc;fixe;36;51.41;hc;0.1887;conflit;2026-12-13
 engie-elec-reference-3-ans-base;Engie;Elec Référence 3 ans;base;fixe;3;11.99;base;0.2403;source_unique;2026-11-25
 engie-elec-reference-3-ans-base;Engie;Elec Référence 3 ans;base;fixe;6;15.58;base;0.2403;source_unique;2026-11-25
 engie-elec-reference-3-ans-base;Engie;Elec Référence 3 ans;base;fixe;9;19.18;base;0.242;source_unique;2026-11-25

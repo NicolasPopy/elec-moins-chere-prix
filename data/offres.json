@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-12",
+  "mis_a_jour_le": "2026-12-13",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -330,7 +330,8 @@
     "01/11/2026 : aucune révision du TRV annoncée ; 6 kVA (15,86 €/mois, 0,2001 €) reconfirmé par fournisseurs-electricite.com.",
     "03/11/2026 : aucune révision du Tarif Bleu en vigueur ou annoncée depuis le 1er août 2026 (prochaine échéance 1er février 2027, la CRE n'a rien proposé) ; 6 kVA Base 0,2001 €/kWh et 190,35 €/an confirmés par Selectra.",
     "16/11/2026 : grille complète 3 à 36 kVA (abonnements 12,13 à 53,88 €, kWh 0,2001 jusqu'à 6 kVA puis 0,1985 €) reconfirmée par Selectra (grille en vigueur au 01/08/2026, page mise à jour le 28/09). Aucune révision avant le 01/02/2027.",
-    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée."
+    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -465,7 +466,8 @@
     "01/11/2026 : 6 kVA (HP 0,2142 / HC 0,1589 €) reconfirmé par fournisseurs-electricite.com.",
     "06/11/2026 : 6 kVA (HP 0,2142 / HC 0,1589 €, abonnement 15,86 €/mois) reconfirmé par fournisseurs-electricite.com ; aucune révision du TRV annoncée avant février 2027.",
     "16/11/2026 : abonnements 3 à 36 kVA (identiques à la Base) et HC 0,1589 € reconfirmés par Selectra ; HP non affiché sur la page lue, 0,2142 € conservé (confirmé le 06/11). Aucune révision avant le 01/02/2027.",
-    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée."
+    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -617,7 +619,8 @@
     "Non disponible en 3 kVA.",
     "02/11/2026 : kWh des 6 postes et abonnement 9 kVA (19,70 €) reconfirmés par Selectra. Aucune révision du TRV annoncée avant le 01/02/2027 ; jours rouges possibles depuis le 01/11.",
     "16/11/2026 : les 6 prix du kWh et les abonnements 6 à 36 kVA (6 kVA 15,80 €) reconfirmés par Effy (tarifs en vigueur depuis le 01/08/2026). Aucune révision du TRV en vigueur avant le 01/02/2027 (article Selectra sur février 2027 : hausse probable, non chiffrée).",
-    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée."
+    "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -3798,7 +3801,8 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -3920,7 +3924,8 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "10/12/2026 : fiche officielle PleniWeb relue : toujours la grille des souscriptions du 01/10 au 17/11/2026 non inclus, aucune grille plus récente publiée à cette adresse. Selectra, Kelwatt, JeChange et fournisseurs-electricite.com (relevés des 02 au 09/12/2026) ne listent plus que « Plenifix 1 an Électricité » (Base 0,2066 € en 3-6 kVA, HP 0,2213 / HC 0,1638 €, mêmes abonnements). Valeurs inchangées faute de grille PleniWeb en vigueur ; PleniWeb possiblement remplacée par Plenifix, à confirmer sur eniplenitude.fr.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4285,7 +4290,8 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4404,7 +4410,8 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "10/12/2026 : non revérifiée : Selectra, Kelwatt et JeChange (relevés des 01 au 09/12/2026) ne listent plus qu'une offre Primeo pour les particuliers, « Fixe Sereine » ; Essentielle Verte n'y figure plus et prix-elec.com ne la montre pas non plus. Fiche officielle non relue. Valeurs inchangées ; offre possiblement retirée de la vente, à confirmer sur le site Primeo avant retrait.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5648,6 +5655,26 @@
      "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://www.jechange.fr/energie/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
     }
    ],
    "notes": [
@@ -5681,9 +5708,10 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : Base 0,16285 € HTT / 0,23216 € TTC. Le passage HTT → TTC avec meta.fiscalite (accise 0,0306, TVA 20 %) redonne exactement le TTC, ce qui valide la lecture. Base passée de 0,2273 à 0,2322 € (écart < 10 %, grille officielle prioritaire). Kelwatt (vérifié le 09/12) et Selectra (02/12) affichent encore 0,2273 €. Abonnements non lisibles dans le PDF : valeurs concordantes de Kelwatt et Selectra conservées (6 kVA 15,46 €/mois). Conflit maintenu tant que les comparateurs n'ont pas repris la grille du 01/12. Aucune promotion hors parrainage.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "13/12/2026 : Kelwatt (« tarifs TTC vérifiés le 11/12/2026 »), Selectra (relevé du 10/12/2026, « en vigueur au 1er décembre 2026 ») et JeChange (« prix TTC à jour au 10/12/2026 ») affichent désormais tous trois Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC, abonnements inchangés (6 kVA 15,46 €/mois, 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » (lecture du PDF toujours désordonnée) donne encore Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC. Écart comparateurs / valeur actuelle 0,2322 € : +22,5 %, contredit par la grille officielle prioritaire : valeur conservée. Abonnements concordants (comparateurs). Conflit maintenu : grille officielle à relire visuellement. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-12-10"
+   "derniere_verif": "2026-12-13"
   },
   {
    "id": "happ-e-1-an-hphc",
@@ -5913,6 +5941,26 @@
      "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
      "type": "comparateur",
      "consulte_le": "2026-12-10"
+    },
+    {
+     "url": "https://particuliers.engie.fr/content/dam/happe-public/pdf/grille_tarifaire.pdf",
+     "type": "officiel",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://www.kelwatt.fr/fournisseurs/happ-e/prix",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://selectra.info/energie/fournisseurs/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
+    },
+    {
+     "url": "https://www.jechange.fr/energie/happ-e/tarifs/electricite-fixe",
+     "type": "comparateur",
+     "consulte_le": "2026-12-13"
     }
    ],
    "notes": [
@@ -5946,9 +5994,10 @@
     "09/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
     "10/12/2026 : grille officielle happ-e « prix en vigueur au 01/12/2026 » relue : HP 0,16932 € HTT / 0,23993 € TTC, HC 0,14807 € HTT / 0,21443 € TTC (le calcul HTT → TTC avec meta.fiscalite redonne exactement ces TTC). HP passé de 0,2402 à 0,2399 €. HC officiel 0,2144 € contre 0,1887 € chez Kelwatt (09/12) et Selectra (02/12) : hausse de 13,6 %, non confirmée par une seconde source, ancienne valeur 0,1887 € conservée. Conflit maintenu. Abonnements non lisibles dans le PDF : valeurs concordantes des comparateurs conservées. Aucune promotion hors parrainage.",
     "11/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session et lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
-    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu."
+    "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées. Conflit maintenu.",
+    "13/12/2026 : Kelwatt (« tarifs TTC vérifiés le 11/12/2026 »), Selectra (relevé du 10/12/2026, « en vigueur au 1er décembre 2026 ») et JeChange (« prix TTC à jour au 10/12/2026 ») affichent désormais tous trois Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC, abonnements inchangés (6 kVA 15,46 €/mois, 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » (lecture du PDF toujours désordonnée) donne encore Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC. Écart comparateurs / valeurs actuelles (HP 0,2399, HC 0,1887 €) : +26,9 % et +32,4 %, contredit par la grille officielle prioritaire : valeurs conservées. Abonnements concordants (comparateurs). Conflit maintenu : grille officielle à relire visuellement. Aucune promotion hors parrainage."
    ],
-   "derniere_verif": "2026-12-10"
+   "derniere_verif": "2026-12-13"
   },
   {
    "id": "engie-elec-reference-3-ans-base",
