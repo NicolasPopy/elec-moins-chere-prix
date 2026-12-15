@@ -6,7 +6,6 @@
 - `gaz-de-bordeaux-novafixe-hphc` hp (6 kVA) : 0.2054 → 0.2089
 - `ilek-enrfixe-plus-base` base (6 kVA) : 0.2691 → 0.2461
 - `la-bellenergie-prudence-base` abonnement (6 kVA) : 15.86 → 19.46
-
 ## 2026-12-14
 - Aucun changement de prix.
 ## 2026-12-13
