@@ -1,5 +1,5 @@
 {
- "mis_a_jour_le": "2026-12-14",
+ "mis_a_jour_le": "2026-12-15",
  "hypotheses": {
   "part_heures_creuses_hphc": 0.32,
   "consommations_kwh": [
@@ -122,17 +122,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 625.31,
-    "cout_annuel_promo_deduite": 625.31,
-    "cout_3_ans_promo_deduite": 1875.93,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -184,6 +173,17 @@
     "cout_annuel": 632.73,
     "cout_annuel_promo_deduite": 632.73,
     "cout_3_ans_promo_deduite": 1898.19,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 633.56,
+    "cout_annuel_promo_deduite": 633.56,
+    "cout_3_ans_promo_deduite": 1900.68,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -254,17 +254,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 645.81,
-    "cout_annuel_promo_deduite": 645.81,
-    "cout_3_ans_promo_deduite": 1937.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-base",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -305,6 +294,17 @@
     "cout_annuel": 686.56,
     "cout_annuel_promo_deduite": 686.56,
     "cout_3_ans_promo_deduite": 2059.68,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 689.01,
+    "cout_annuel_promo_deduite": 689.01,
+    "cout_3_ans_promo_deduite": 2067.03,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -357,9 +357,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 891.63,
-    "cout_annuel_promo_deduite": 891.63,
-    "cout_3_ans_promo_deduite": 2674.89,
+    "cout_annuel": 834.13,
+    "cout_annuel_promo_deduite": 834.13,
+    "cout_3_ans_promo_deduite": 2502.39,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -498,17 +498,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1009.11,
-    "cout_annuel_promo_deduite": 1009.11,
-    "cout_3_ans_promo_deduite": 3027.33,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -538,6 +527,17 @@
     "cout_annuel": 1015.36,
     "cout_annuel_promo_deduite": 1015.36,
     "cout_3_ans_promo_deduite": 3046.07,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1023.96,
+    "cout_annuel_promo_deduite": 1023.96,
+    "cout_3_ans_promo_deduite": 3071.88,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -597,17 +597,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1046.01,
-    "cout_annuel_promo_deduite": 1046.01,
-    "cout_3_ans_promo_deduite": 3138.03,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-base",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -637,6 +626,17 @@
     "cout_annuel": 1082.46,
     "cout_annuel_promo_deduite": 1082.46,
     "cout_3_ans_promo_deduite": 3247.38,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1089.21,
+    "cout_annuel_promo_deduite": 1089.21,
+    "cout_3_ans_promo_deduite": 3267.63,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -711,9 +711,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1429.83,
-    "cout_annuel_promo_deduite": 1429.83,
-    "cout_3_ans_promo_deduite": 4289.49,
+    "cout_annuel": 1326.33,
+    "cout_annuel_promo_deduite": 1326.33,
+    "cout_3_ans_promo_deduite": 3978.99,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -852,17 +852,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1680.76,
-    "cout_annuel_promo_deduite": 1680.76,
-    "cout_3_ans_promo_deduite": 5042.28,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -892,6 +881,17 @@
     "cout_annuel": 1691.86,
     "cout_annuel_promo_deduite": 1691.86,
     "cout_3_ans_promo_deduite": 5075.59,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1707.16,
+    "cout_annuel_promo_deduite": 1707.16,
+    "cout_3_ans_promo_deduite": 5121.48,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -951,17 +951,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1746.36,
-    "cout_annuel_promo_deduite": 1746.36,
-    "cout_3_ans_promo_deduite": 5239.08,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "urban-solar-base",
     "fournisseur": "Urban Solar Energy",
     "offre": "Électricité avec stockage virtuel",
@@ -980,6 +969,17 @@
     "cout_annuel": 1763.16,
     "cout_annuel_promo_deduite": 1763.16,
     "cout_3_ans_promo_deduite": 5289.48,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1789.56,
+    "cout_annuel_promo_deduite": 1789.56,
+    "cout_3_ans_promo_deduite": 5368.68,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1065,9 +1065,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2371.68,
-    "cout_annuel_promo_deduite": 2371.68,
-    "cout_3_ans_promo_deduite": 7115.04,
+    "cout_annuel": 2187.68,
+    "cout_annuel_promo_deduite": 2187.68,
+    "cout_3_ans_promo_deduite": 6563.04,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -1184,17 +1184,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 661.86,
-    "cout_annuel_promo_deduite": 661.86,
-    "cout_3_ans_promo_deduite": 1985.58,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-online-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Online",
@@ -1228,6 +1217,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 669.73,
+    "cout_annuel_promo_deduite": 669.73,
+    "cout_3_ans_promo_deduite": 2009.19,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -1235,17 +1235,6 @@
     "cout_annuel": 670.07,
     "cout_annuel_promo_deduite": 670.07,
     "cout_3_ans_promo_deduite": 2010.21,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 670.19,
-    "cout_annuel_promo_deduite": 670.19,
-    "cout_3_ans_promo_deduite": 2010.57,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1279,6 +1268,17 @@
     "cout_annuel": 673.54,
     "cout_annuel_promo_deduite": 673.54,
     "cout_3_ans_promo_deduite": 2020.62,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 678.44,
+    "cout_annuel_promo_deduite": 678.44,
+    "cout_3_ans_promo_deduite": 2035.32,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1363,17 +1363,6 @@
     "id": "edf-tarif-bleu-base",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
-    "option": "base",
-    "cout_annuel": 690.57,
-    "cout_annuel_promo_deduite": 690.57,
-    "cout_3_ans_promo_deduite": 2071.71,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
     "option": "base",
     "cout_annuel": 690.57,
     "cout_annuel_promo_deduite": 690.57,
@@ -1470,6 +1459,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 733.77,
+    "cout_annuel_promo_deduite": 733.77,
+    "cout_3_ans_promo_deduite": 2201.31,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "happ-e-1-an-hphc",
     "fournisseur": "Happ-e",
     "offre": "Électricité 1 an",
@@ -1518,9 +1518,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 973.95,
-    "cout_annuel_promo_deduite": 973.95,
-    "cout_3_ans_promo_deduite": 2921.85,
+    "cout_annuel": 916.45,
+    "cout_annuel_promo_deduite": 916.45,
+    "cout_3_ans_promo_deduite": 2749.35,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -1648,17 +1648,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1039.0,
-    "cout_annuel_promo_deduite": 1039.0,
-    "cout_3_ans_promo_deduite": 3116.99,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-online-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Online",
@@ -1703,6 +1692,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1053.16,
+    "cout_annuel_promo_deduite": 1053.16,
+    "cout_3_ans_promo_deduite": 3159.49,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -1710,17 +1710,6 @@
     "cout_annuel": 1053.87,
     "cout_annuel_promo_deduite": 1053.87,
     "cout_3_ans_promo_deduite": 3161.61,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1053.99,
-    "cout_annuel_promo_deduite": 1053.99,
-    "cout_3_ans_promo_deduite": 3161.97,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1743,6 +1732,17 @@
     "cout_annuel": 1060.12,
     "cout_annuel_promo_deduite": 1060.12,
     "cout_3_ans_promo_deduite": 3180.35,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1068.84,
+    "cout_annuel_promo_deduite": 1068.84,
+    "cout_3_ans_promo_deduite": 3206.52,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1813,17 +1813,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1090.77,
-    "cout_annuel_promo_deduite": 1090.77,
-    "cout_3_ans_promo_deduite": 3272.31,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-base",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -1875,6 +1864,17 @@
     "cout_annuel": 1127.22,
     "cout_annuel_promo_deduite": 1127.22,
     "cout_3_ans_promo_deduite": 3381.66,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1133.97,
+    "cout_annuel_promo_deduite": 1133.97,
+    "cout_3_ans_promo_deduite": 3401.91,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -1971,9 +1971,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1512.15,
-    "cout_annuel_promo_deduite": 1512.15,
-    "cout_3_ans_promo_deduite": 4536.45,
+    "cout_annuel": 1408.65,
+    "cout_annuel_promo_deduite": 1408.65,
+    "cout_3_ans_promo_deduite": 4225.95,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -2112,17 +2112,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1698.98,
-    "cout_annuel_promo_deduite": 1698.98,
-    "cout_3_ans_promo_deduite": 5096.95,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-zen-online-hphc",
     "fournisseur": "EDF",
     "offre": "Zen Online",
@@ -2156,6 +2145,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1724.17,
+    "cout_annuel_promo_deduite": 1724.17,
+    "cout_3_ans_promo_deduite": 5172.5,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -2163,17 +2163,6 @@
     "cout_annuel": 1725.52,
     "cout_annuel_promo_deduite": 1725.52,
     "cout_3_ans_promo_deduite": 5176.56,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1725.64,
-    "cout_annuel_promo_deduite": 1725.64,
-    "cout_3_ans_promo_deduite": 5176.92,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2196,6 +2185,17 @@
     "cout_annuel": 1736.62,
     "cout_annuel_promo_deduite": 1736.62,
     "cout_3_ans_promo_deduite": 5209.87,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1752.04,
+    "cout_annuel_promo_deduite": 1752.04,
+    "cout_3_ans_promo_deduite": 5256.12,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2266,17 +2266,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1791.12,
-    "cout_annuel_promo_deduite": 1791.12,
-    "cout_3_ans_promo_deduite": 5373.36,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "urban-solar-base",
     "fournisseur": "Urban Solar Energy",
     "offre": "Électricité avec stockage virtuel",
@@ -2317,6 +2306,17 @@
     "cout_annuel": 1826.38,
     "cout_annuel_promo_deduite": 1826.38,
     "cout_3_ans_promo_deduite": 5479.15,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1834.32,
+    "cout_annuel_promo_deduite": 1834.32,
+    "cout_3_ans_promo_deduite": 5502.96,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2424,9 +2424,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2454.0,
-    "cout_annuel_promo_deduite": 2454.0,
-    "cout_3_ans_promo_deduite": 7362.0,
+    "cout_annuel": 2270.0,
+    "cout_annuel_promo_deduite": 2270.0,
+    "cout_3_ans_promo_deduite": 6810.0,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -2510,17 +2510,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 709.98,
-    "cout_annuel_promo_deduite": 709.98,
-    "cout_3_ans_promo_deduite": 2129.94,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -2565,17 +2554,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 714.56,
-    "cout_annuel_promo_deduite": 714.56,
-    "cout_3_ans_promo_deduite": 2143.68,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -2609,6 +2587,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 717.85,
+    "cout_annuel_promo_deduite": 717.85,
+    "cout_3_ans_promo_deduite": 2153.55,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "plenitude-pleniweb-hphc",
     "fournisseur": "Plenitude",
     "offre": "PleniWeb 1 an",
@@ -2616,6 +2605,17 @@
     "cout_annuel": 718.77,
     "cout_annuel_promo_deduite": 718.77,
     "cout_3_ans_promo_deduite": 2156.3,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 722.81,
+    "cout_annuel_promo_deduite": 722.81,
+    "cout_3_ans_promo_deduite": 2168.43,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -2689,17 +2689,6 @@
     "id": "edf-tarif-bleu-base",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
-    "option": "base",
-    "cout_annuel": 734.81,
-    "cout_annuel_promo_deduite": 734.81,
-    "cout_3_ans_promo_deduite": 2204.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
     "option": "base",
     "cout_annuel": 734.81,
     "cout_annuel_promo_deduite": 734.81,
@@ -2818,6 +2807,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 778.01,
+    "cout_annuel_promo_deduite": 778.01,
+    "cout_3_ans_promo_deduite": 2334.03,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "happ-e-1-an-hphc",
     "fournisseur": "Happ-e",
     "offre": "Électricité 1 an",
@@ -2866,9 +2866,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1077.95,
-    "cout_annuel_promo_deduite": 1077.95,
-    "cout_3_ans_promo_deduite": 3233.85,
+    "cout_annuel": 1020.7,
+    "cout_annuel_promo_deduite": 1020.7,
+    "cout_3_ans_promo_deduite": 3062.1,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -2963,17 +2963,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1087.12,
-    "cout_annuel_promo_deduite": 1087.12,
-    "cout_3_ans_promo_deduite": 3261.35,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3029,17 +3018,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1095.36,
-    "cout_annuel_promo_deduite": 1095.36,
-    "cout_3_ans_promo_deduite": 3286.08,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3069,6 +3047,28 @@
     "cout_annuel": 1097.61,
     "cout_annuel_promo_deduite": 1097.61,
     "cout_3_ans_promo_deduite": 3292.83,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1101.28,
+    "cout_annuel_promo_deduite": 1101.28,
+    "cout_3_ans_promo_deduite": 3303.85,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1110.21,
+    "cout_annuel_promo_deduite": 1110.21,
+    "cout_3_ans_promo_deduite": 3330.63,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3139,17 +3139,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1131.81,
-    "cout_annuel_promo_deduite": 1131.81,
-    "cout_3_ans_promo_deduite": 3395.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -3212,6 +3201,17 @@
     "cout_annuel": 1167.81,
     "cout_annuel_promo_deduite": 1167.81,
     "cout_3_ans_promo_deduite": 3503.43,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1175.01,
+    "cout_annuel_promo_deduite": 1175.01,
+    "cout_3_ans_promo_deduite": 3525.03,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3308,9 +3308,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1612.95,
-    "cout_annuel_promo_deduite": 1612.95,
-    "cout_3_ans_promo_deduite": 4838.85,
+    "cout_annuel": 1509.9,
+    "cout_annuel_promo_deduite": 1509.9,
+    "cout_3_ans_promo_deduite": 4529.7,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -3416,17 +3416,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1747.1,
-    "cout_annuel_promo_deduite": 1747.1,
-    "cout_3_ans_promo_deduite": 5241.31,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3471,17 +3460,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1761.76,
-    "cout_annuel_promo_deduite": 1761.76,
-    "cout_3_ans_promo_deduite": 5285.28,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3511,6 +3489,28 @@
     "cout_annuel": 1765.76,
     "cout_annuel_promo_deduite": 1765.76,
     "cout_3_ans_promo_deduite": 5297.28,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1772.29,
+    "cout_annuel_promo_deduite": 1772.29,
+    "cout_3_ans_promo_deduite": 5316.86,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1788.16,
+    "cout_annuel_promo_deduite": 1788.16,
+    "cout_3_ans_promo_deduite": 5364.48,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3581,17 +3581,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1826.56,
-    "cout_annuel_promo_deduite": 1826.56,
-    "cout_3_ans_promo_deduite": 5479.68,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -3632,6 +3621,17 @@
     "cout_annuel": 1868.5,
     "cout_annuel_promo_deduite": 1868.5,
     "cout_3_ans_promo_deduite": 5605.51,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1869.76,
+    "cout_annuel_promo_deduite": 1869.76,
+    "cout_3_ans_promo_deduite": 5609.28,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -3750,9 +3750,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2549.2,
-    "cout_annuel_promo_deduite": 2549.2,
-    "cout_3_ans_promo_deduite": 7647.6,
+    "cout_annuel": 2366.0,
+    "cout_annuel_promo_deduite": 2366.0,
+    "cout_3_ans_promo_deduite": 7098.0,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -3825,17 +3825,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 756.54,
-    "cout_annuel_promo_deduite": 756.54,
-    "cout_3_ans_promo_deduite": 2269.62,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3891,17 +3880,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 761.12,
-    "cout_annuel_promo_deduite": 761.12,
-    "cout_3_ans_promo_deduite": 2283.36,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -3935,6 +3913,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 764.41,
+    "cout_annuel_promo_deduite": 764.41,
+    "cout_3_ans_promo_deduite": 2293.23,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "plenitude-pleniweb-hphc",
     "fournisseur": "Plenitude",
     "offre": "PleniWeb 1 an",
@@ -3942,6 +3931,17 @@
     "cout_annuel": 765.3,
     "cout_annuel_promo_deduite": 765.3,
     "cout_3_ans_promo_deduite": 2295.89,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 769.37,
+    "cout_annuel_promo_deduite": 769.37,
+    "cout_3_ans_promo_deduite": 2308.11,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4026,17 +4026,6 @@
     "id": "edf-tarif-bleu-base",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
-    "option": "base",
-    "cout_annuel": 781.37,
-    "cout_annuel_promo_deduite": 781.37,
-    "cout_3_ans_promo_deduite": 2344.11,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
     "option": "base",
     "cout_annuel": 781.37,
     "cout_annuel_promo_deduite": 781.37,
@@ -4144,6 +4133,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 824.57,
+    "cout_annuel_promo_deduite": 824.57,
+    "cout_3_ans_promo_deduite": 2473.71,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "happ-e-1-an-hphc",
     "fournisseur": "Happ-e",
     "offre": "Électricité 1 an",
@@ -4192,9 +4192,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1189.07,
-    "cout_annuel_promo_deduite": 1189.07,
-    "cout_3_ans_promo_deduite": 3567.21,
+    "cout_annuel": 1131.82,
+    "cout_annuel_promo_deduite": 1131.82,
+    "cout_3_ans_promo_deduite": 3395.46,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -4278,17 +4278,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1133.68,
-    "cout_annuel_promo_deduite": 1133.68,
-    "cout_3_ans_promo_deduite": 3401.03,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -4355,17 +4344,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1141.92,
-    "cout_annuel_promo_deduite": 1141.92,
-    "cout_3_ans_promo_deduite": 3425.76,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -4395,6 +4373,28 @@
     "cout_annuel": 1144.17,
     "cout_annuel_promo_deduite": 1144.17,
     "cout_3_ans_promo_deduite": 3432.51,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1147.84,
+    "cout_annuel_promo_deduite": 1147.84,
+    "cout_3_ans_promo_deduite": 3443.53,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1156.77,
+    "cout_annuel_promo_deduite": 1156.77,
+    "cout_3_ans_promo_deduite": 3470.31,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4465,17 +4465,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1178.37,
-    "cout_annuel_promo_deduite": 1178.37,
-    "cout_3_ans_promo_deduite": 3535.11,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -4538,6 +4527,17 @@
     "cout_annuel": 1214.37,
     "cout_annuel_promo_deduite": 1214.37,
     "cout_3_ans_promo_deduite": 3643.11,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1221.57,
+    "cout_annuel_promo_deduite": 1221.57,
+    "cout_3_ans_promo_deduite": 3664.71,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4634,9 +4634,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1724.07,
-    "cout_annuel_promo_deduite": 1724.07,
-    "cout_3_ans_promo_deduite": 5172.21,
+    "cout_annuel": 1621.02,
+    "cout_annuel_promo_deduite": 1621.02,
+    "cout_3_ans_promo_deduite": 4863.06,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -4742,17 +4742,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1793.66,
-    "cout_annuel_promo_deduite": 1793.66,
-    "cout_3_ans_promo_deduite": 5380.99,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -4797,17 +4786,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1808.32,
-    "cout_annuel_promo_deduite": 1808.32,
-    "cout_3_ans_promo_deduite": 5424.96,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -4837,6 +4815,28 @@
     "cout_annuel": 1812.32,
     "cout_annuel_promo_deduite": 1812.32,
     "cout_3_ans_promo_deduite": 5436.96,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1818.85,
+    "cout_annuel_promo_deduite": 1818.85,
+    "cout_3_ans_promo_deduite": 5456.54,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1834.72,
+    "cout_annuel_promo_deduite": 1834.72,
+    "cout_3_ans_promo_deduite": 5504.16,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -4907,17 +4907,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1873.12,
-    "cout_annuel_promo_deduite": 1873.12,
-    "cout_3_ans_promo_deduite": 5619.36,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -4958,6 +4947,17 @@
     "cout_annuel": 1914.94,
     "cout_annuel_promo_deduite": 1914.94,
     "cout_3_ans_promo_deduite": 5744.83,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1916.32,
+    "cout_annuel_promo_deduite": 1916.32,
+    "cout_3_ans_promo_deduite": 5748.96,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5076,9 +5076,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2660.32,
-    "cout_annuel_promo_deduite": 2660.32,
-    "cout_3_ans_promo_deduite": 7980.96,
+    "cout_annuel": 2477.12,
+    "cout_annuel_promo_deduite": 2477.12,
+    "cout_3_ans_promo_deduite": 7431.36,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -5140,17 +5140,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 800.22,
-    "cout_annuel_promo_deduite": 800.22,
-    "cout_3_ans_promo_deduite": 2400.66,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -5195,17 +5184,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 804.8,
-    "cout_annuel_promo_deduite": 804.8,
-    "cout_3_ans_promo_deduite": 2414.4,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -5239,6 +5217,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 808.09,
+    "cout_annuel_promo_deduite": 808.09,
+    "cout_3_ans_promo_deduite": 2424.27,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "plenitude-pleniweb-hphc",
     "fournisseur": "Plenitude",
     "offre": "PleniWeb 1 an",
@@ -5246,6 +5235,17 @@
     "cout_annuel": 808.94,
     "cout_annuel_promo_deduite": 808.94,
     "cout_3_ans_promo_deduite": 2426.81,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 813.05,
+    "cout_annuel_promo_deduite": 813.05,
+    "cout_3_ans_promo_deduite": 2439.15,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5330,17 +5330,6 @@
     "id": "edf-tarif-bleu-base",
     "fournisseur": "EDF",
     "offre": "Tarif Bleu",
-    "option": "base",
-    "cout_annuel": 825.05,
-    "cout_annuel_promo_deduite": 825.05,
-    "cout_3_ans_promo_deduite": 2475.15,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
     "option": "base",
     "cout_annuel": 825.05,
     "cout_annuel_promo_deduite": 825.05,
@@ -5437,6 +5426,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 868.25,
+    "cout_annuel_promo_deduite": 868.25,
+    "cout_3_ans_promo_deduite": 2604.75,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "happ-e-1-an-hphc",
     "fournisseur": "Happ-e",
     "offre": "Électricité 1 an",
@@ -5485,9 +5485,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1265.75,
-    "cout_annuel_promo_deduite": 1265.75,
-    "cout_3_ans_promo_deduite": 3797.25,
+    "cout_annuel": 1208.5,
+    "cout_annuel_promo_deduite": 1208.5,
+    "cout_3_ans_promo_deduite": 3625.5,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -5545,17 +5545,6 @@
     "cout_annuel": 1170.03,
     "cout_annuel_promo_deduite": 1170.03,
     "cout_3_ans_promo_deduite": 3510.1,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1177.36,
-    "cout_annuel_promo_deduite": 1177.36,
-    "cout_3_ans_promo_deduite": 3532.07,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5626,17 +5615,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1185.6,
-    "cout_annuel_promo_deduite": 1185.6,
-    "cout_3_ans_promo_deduite": 3556.8,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -5666,6 +5644,28 @@
     "cout_annuel": 1187.85,
     "cout_annuel_promo_deduite": 1187.85,
     "cout_3_ans_promo_deduite": 3563.55,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1191.52,
+    "cout_annuel_promo_deduite": 1191.52,
+    "cout_3_ans_promo_deduite": 3574.57,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1200.45,
+    "cout_annuel_promo_deduite": 1200.45,
+    "cout_3_ans_promo_deduite": 3601.35,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5736,17 +5736,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1222.05,
-    "cout_annuel_promo_deduite": 1222.05,
-    "cout_3_ans_promo_deduite": 3666.15,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -5798,6 +5787,17 @@
     "cout_annuel": 1258.05,
     "cout_annuel_promo_deduite": 1258.05,
     "cout_3_ans_promo_deduite": 3774.15,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1265.25,
+    "cout_annuel_promo_deduite": 1265.25,
+    "cout_3_ans_promo_deduite": 3795.75,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -5894,9 +5894,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1800.75,
-    "cout_annuel_promo_deduite": 1800.75,
-    "cout_3_ans_promo_deduite": 5402.25,
+    "cout_annuel": 1697.7,
+    "cout_annuel_promo_deduite": 1697.7,
+    "cout_3_ans_promo_deduite": 5093.1,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -5980,17 +5980,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1837.34,
-    "cout_annuel_promo_deduite": 1837.34,
-    "cout_3_ans_promo_deduite": 5512.03,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-hphc",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -6035,17 +6024,6 @@
     "verification": "confirme"
    },
    {
-    "id": "gaz-de-bordeaux-novafixe-base",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "base",
-    "cout_annuel": 1852.0,
-    "cout_annuel_promo_deduite": 1852.0,
-    "cout_3_ans_promo_deduite": 5556.0,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "primeo-essentielle-verte-base",
     "fournisseur": "Primeo Énergie",
     "offre": "Essentielle Verte",
@@ -6075,6 +6053,28 @@
     "cout_annuel": 1856.0,
     "cout_annuel_promo_deduite": 1856.0,
     "cout_3_ans_promo_deduite": 5568.0,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1862.53,
+    "cout_annuel_promo_deduite": 1862.53,
+    "cout_3_ans_promo_deduite": 5587.58,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-base",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "base",
+    "cout_annuel": 1878.4,
+    "cout_annuel_promo_deduite": 1878.4,
+    "cout_3_ans_promo_deduite": 5635.2,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6145,17 +6145,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1916.8,
-    "cout_annuel_promo_deduite": 1916.8,
-    "cout_3_ans_promo_deduite": 5750.4,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -6185,6 +6174,17 @@
     "cout_annuel": 1934.4,
     "cout_annuel_promo_deduite": 1934.4,
     "cout_3_ans_promo_deduite": 5803.2,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1960.0,
+    "cout_annuel_promo_deduite": 1960.0,
+    "cout_3_ans_promo_deduite": 5880.0,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6303,9 +6303,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2737.0,
-    "cout_annuel_promo_deduite": 2737.0,
-    "cout_3_ans_promo_deduite": 8211.0,
+    "cout_annuel": 2553.8,
+    "cout_annuel_promo_deduite": 2553.8,
+    "cout_3_ans_promo_deduite": 7661.4,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -6363,17 +6363,6 @@
     "cout_annuel": 842.63,
     "cout_annuel_promo_deduite": 842.63,
     "cout_3_ans_promo_deduite": 2527.89,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 845.1,
-    "cout_annuel_promo_deduite": 845.1,
-    "cout_3_ans_promo_deduite": 2535.3,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6440,6 +6429,17 @@
     "cout_annuel": 850.93,
     "cout_annuel_promo_deduite": 850.93,
     "cout_3_ans_promo_deduite": 2552.79,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 852.97,
+    "cout_annuel_promo_deduite": 852.97,
+    "cout_3_ans_promo_deduite": 2558.91,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6554,17 +6554,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 869.93,
-    "cout_annuel_promo_deduite": 869.93,
-    "cout_3_ans_promo_deduite": 2609.79,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -6653,6 +6642,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 913.13,
+    "cout_annuel_promo_deduite": 913.13,
+    "cout_3_ans_promo_deduite": 2739.39,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "happ-e-1-an-hphc",
     "fournisseur": "Happ-e",
     "offre": "Électricité 1 an",
@@ -6701,9 +6701,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1324.07,
-    "cout_annuel_promo_deduite": 1324.07,
-    "cout_3_ans_promo_deduite": 3972.21,
+    "cout_annuel": 1266.82,
+    "cout_annuel_promo_deduite": 1266.82,
+    "cout_3_ans_promo_deduite": 3800.46,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -6761,17 +6761,6 @@
     "cout_annuel": 1214.97,
     "cout_annuel_promo_deduite": 1214.97,
     "cout_3_ans_promo_deduite": 3644.92,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1222.24,
-    "cout_annuel_promo_deduite": 1222.24,
-    "cout_3_ans_promo_deduite": 3666.71,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -6875,6 +6864,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1236.4,
+    "cout_annuel_promo_deduite": 1236.4,
+    "cout_3_ans_promo_deduite": 3709.21,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -6941,17 +6941,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1266.93,
-    "cout_annuel_promo_deduite": 1266.93,
-    "cout_3_ans_promo_deduite": 3800.79,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -7003,6 +6992,17 @@
     "cout_annuel": 1302.93,
     "cout_annuel_promo_deduite": 1302.93,
     "cout_3_ans_promo_deduite": 3908.79,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1310.13,
+    "cout_annuel_promo_deduite": 1310.13,
+    "cout_3_ans_promo_deduite": 3930.39,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7099,9 +7099,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1859.07,
-    "cout_annuel_promo_deduite": 1859.07,
-    "cout_3_ans_promo_deduite": 5577.21,
+    "cout_annuel": 1756.02,
+    "cout_annuel_promo_deduite": 1756.02,
+    "cout_3_ans_promo_deduite": 5268.06,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -7170,17 +7170,6 @@
     "cout_annuel": 1861.15,
     "cout_annuel_promo_deduite": 1861.15,
     "cout_3_ans_promo_deduite": 5583.45,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1882.22,
-    "cout_annuel_promo_deduite": 1882.22,
-    "cout_3_ans_promo_deduite": 5646.67,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7273,6 +7262,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1907.41,
+    "cout_annuel_promo_deduite": 1907.41,
+    "cout_3_ans_promo_deduite": 5722.22,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -7339,17 +7339,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1961.68,
-    "cout_annuel_promo_deduite": 1961.68,
-    "cout_3_ans_promo_deduite": 5885.04,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -7379,6 +7368,17 @@
     "cout_annuel": 1979.28,
     "cout_annuel_promo_deduite": 1979.28,
     "cout_3_ans_promo_deduite": 5937.84,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 2004.88,
+    "cout_annuel_promo_deduite": 2004.88,
+    "cout_3_ans_promo_deduite": 6014.64,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7497,9 +7497,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2795.32,
-    "cout_annuel_promo_deduite": 2795.32,
-    "cout_3_ans_promo_deduite": 8385.96,
+    "cout_annuel": 2612.12,
+    "cout_annuel_promo_deduite": 2612.12,
+    "cout_3_ans_promo_deduite": 7836.36,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -7557,17 +7557,6 @@
     "cout_annuel": 935.63,
     "cout_annuel_promo_deduite": 935.63,
     "cout_3_ans_promo_deduite": 2806.89,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 940.98,
-    "cout_annuel_promo_deduite": 940.98,
-    "cout_3_ans_promo_deduite": 2822.94,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7634,6 +7623,17 @@
     "cout_annuel": 946.93,
     "cout_annuel_promo_deduite": 946.93,
     "cout_3_ans_promo_deduite": 2840.79,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 948.85,
+    "cout_annuel_promo_deduite": 948.85,
+    "cout_3_ans_promo_deduite": 2846.55,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -7748,17 +7748,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 965.93,
-    "cout_annuel_promo_deduite": 965.93,
-    "cout_3_ans_promo_deduite": 2897.79,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -7847,6 +7836,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1009.13,
+    "cout_annuel_promo_deduite": 1009.13,
+    "cout_3_ans_promo_deduite": 3027.39,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "mint-hphc",
     "fournisseur": "Mint Énergie",
     "offre": "Online & Green",
@@ -7895,9 +7895,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1454.99,
-    "cout_annuel_promo_deduite": 1454.99,
-    "cout_3_ans_promo_deduite": 4364.97,
+    "cout_annuel": 1397.74,
+    "cout_annuel_promo_deduite": 1397.74,
+    "cout_3_ans_promo_deduite": 4193.22,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -7966,17 +7966,6 @@
     "cout_annuel": 1317.03,
     "cout_annuel_promo_deduite": 1317.03,
     "cout_3_ans_promo_deduite": 3951.09,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1318.12,
-    "cout_annuel_promo_deduite": 1318.12,
-    "cout_3_ans_promo_deduite": 3954.35,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8058,6 +8047,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1332.28,
+    "cout_annuel_promo_deduite": 1332.28,
+    "cout_3_ans_promo_deduite": 3996.85,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "geg-elec-verte-fixe-3-ans-hphc",
     "fournisseur": "GEG",
     "offre": "Mon Offre Elec Verte – Fixe 3 ans",
@@ -8135,17 +8135,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1362.93,
-    "cout_annuel_promo_deduite": 1362.93,
-    "cout_3_ans_promo_deduite": 4088.79,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -8197,6 +8186,17 @@
     "cout_annuel": 1398.93,
     "cout_annuel_promo_deduite": 1398.93,
     "cout_3_ans_promo_deduite": 4196.79,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1406.13,
+    "cout_annuel_promo_deduite": 1406.13,
+    "cout_3_ans_promo_deduite": 4218.39,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8293,9 +8293,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1989.99,
-    "cout_annuel_promo_deduite": 1989.99,
-    "cout_3_ans_promo_deduite": 5969.97,
+    "cout_annuel": 1886.94,
+    "cout_annuel_promo_deduite": 1886.94,
+    "cout_3_ans_promo_deduite": 5660.82,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -8364,17 +8364,6 @@
     "cout_annuel": 1957.07,
     "cout_annuel_promo_deduite": 1957.07,
     "cout_3_ans_promo_deduite": 5871.21,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1978.1,
-    "cout_annuel_promo_deduite": 1978.1,
-    "cout_3_ans_promo_deduite": 5934.31,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8467,6 +8456,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 2003.29,
+    "cout_annuel_promo_deduite": 2003.29,
+    "cout_3_ans_promo_deduite": 6009.86,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -8533,17 +8533,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 2057.68,
-    "cout_annuel_promo_deduite": 2057.68,
-    "cout_3_ans_promo_deduite": 6173.04,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -8573,6 +8562,17 @@
     "cout_annuel": 2075.44,
     "cout_annuel_promo_deduite": 2075.44,
     "cout_3_ans_promo_deduite": 6226.32,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 2100.88,
+    "cout_annuel_promo_deduite": 2100.88,
+    "cout_3_ans_promo_deduite": 6302.64,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8691,9 +8691,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2926.24,
-    "cout_annuel_promo_deduite": 2926.24,
-    "cout_3_ans_promo_deduite": 8778.72,
+    "cout_annuel": 2743.04,
+    "cout_annuel_promo_deduite": 2743.04,
+    "cout_3_ans_promo_deduite": 8229.12,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -8751,17 +8751,6 @@
     "cout_annuel": 1021.19,
     "cout_annuel_promo_deduite": 1021.19,
     "cout_3_ans_promo_deduite": 3063.57,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1028.94,
-    "cout_annuel_promo_deduite": 1028.94,
-    "cout_3_ans_promo_deduite": 3086.82,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8828,6 +8817,17 @@
     "cout_annuel": 1034.89,
     "cout_annuel_promo_deduite": 1034.89,
     "cout_3_ans_promo_deduite": 3104.67,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1036.81,
+    "cout_annuel_promo_deduite": 1036.81,
+    "cout_3_ans_promo_deduite": 3110.43,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -8942,17 +8942,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1053.89,
-    "cout_annuel_promo_deduite": 1053.89,
-    "cout_3_ans_promo_deduite": 3161.67,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -9041,6 +9030,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1097.09,
+    "cout_annuel_promo_deduite": 1097.09,
+    "cout_3_ans_promo_deduite": 3291.27,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "mint-hphc",
     "fournisseur": "Mint Énergie",
     "offre": "Online & Green",
@@ -9089,9 +9089,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1615.79,
-    "cout_annuel_promo_deduite": 1615.79,
-    "cout_3_ans_promo_deduite": 4847.37,
+    "cout_annuel": 1558.54,
+    "cout_annuel_promo_deduite": 1558.54,
+    "cout_3_ans_promo_deduite": 4675.62,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -9160,17 +9160,6 @@
     "cout_annuel": 1402.59,
     "cout_annuel_promo_deduite": 1402.59,
     "cout_3_ans_promo_deduite": 4207.77,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1406.08,
-    "cout_annuel_promo_deduite": 1406.08,
-    "cout_3_ans_promo_deduite": 4218.23,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9252,6 +9241,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1420.24,
+    "cout_annuel_promo_deduite": 1420.24,
+    "cout_3_ans_promo_deduite": 4260.73,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "geg-elec-verte-fixe-3-ans-hphc",
     "fournisseur": "GEG",
     "offre": "Mon Offre Elec Verte – Fixe 3 ans",
@@ -9329,17 +9329,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1450.89,
-    "cout_annuel_promo_deduite": 1450.89,
-    "cout_3_ans_promo_deduite": 4352.67,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -9391,6 +9380,17 @@
     "cout_annuel": 1486.89,
     "cout_annuel_promo_deduite": 1486.89,
     "cout_3_ans_promo_deduite": 4460.67,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1494.09,
+    "cout_annuel_promo_deduite": 1494.09,
+    "cout_3_ans_promo_deduite": 4482.27,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9487,9 +9487,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2150.79,
-    "cout_annuel_promo_deduite": 2150.79,
-    "cout_3_ans_promo_deduite": 6452.37,
+    "cout_annuel": 2047.74,
+    "cout_annuel_promo_deduite": 2047.74,
+    "cout_3_ans_promo_deduite": 6143.22,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -9558,17 +9558,6 @@
     "cout_annuel": 2045.08,
     "cout_annuel_promo_deduite": 2045.08,
     "cout_3_ans_promo_deduite": 6135.24,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 2066.06,
-    "cout_annuel_promo_deduite": 2066.06,
-    "cout_3_ans_promo_deduite": 6198.19,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9661,6 +9650,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 2091.25,
+    "cout_annuel_promo_deduite": 2091.25,
+    "cout_3_ans_promo_deduite": 6273.74,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -9727,17 +9727,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 2145.64,
-    "cout_annuel_promo_deduite": 2145.64,
-    "cout_3_ans_promo_deduite": 6436.92,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -9767,6 +9756,17 @@
     "cout_annuel": 2164.6,
     "cout_annuel_promo_deduite": 2164.6,
     "cout_3_ans_promo_deduite": 6493.8,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 2188.84,
+    "cout_annuel_promo_deduite": 2188.84,
+    "cout_3_ans_promo_deduite": 6566.52,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -9885,9 +9885,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 3087.04,
-    "cout_annuel_promo_deduite": 3087.04,
-    "cout_3_ans_promo_deduite": 9261.12,
+    "cout_annuel": 2903.84,
+    "cout_annuel_promo_deduite": 2903.84,
+    "cout_3_ans_promo_deduite": 8711.52,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -9945,17 +9945,6 @@
     "cout_annuel": 1107.23,
     "cout_annuel_promo_deduite": 1107.23,
     "cout_3_ans_promo_deduite": 3321.69,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1117.98,
-    "cout_annuel_promo_deduite": 1117.98,
-    "cout_3_ans_promo_deduite": 3353.94,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10033,6 +10022,17 @@
     "cout_annuel": 1123.81,
     "cout_annuel_promo_deduite": 1123.81,
     "cout_3_ans_promo_deduite": 3371.43,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1125.85,
+    "cout_annuel_promo_deduite": 1125.85,
+    "cout_3_ans_promo_deduite": 3377.55,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10147,17 +10147,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1142.81,
-    "cout_annuel_promo_deduite": 1142.81,
-    "cout_3_ans_promo_deduite": 3428.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -10235,6 +10224,17 @@
     "verification": "confirme"
    },
    {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1186.01,
+    "cout_annuel_promo_deduite": 1186.01,
+    "cout_3_ans_promo_deduite": 3558.03,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "mint-hphc",
     "fournisseur": "Mint Énergie",
     "offre": "Online & Green",
@@ -10283,9 +10283,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 1733.75,
-    "cout_annuel_promo_deduite": 1733.75,
-    "cout_3_ans_promo_deduite": 5201.25,
+    "cout_annuel": 1676.5,
+    "cout_annuel_promo_deduite": 1676.5,
+    "cout_3_ans_promo_deduite": 5029.5,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -10354,17 +10354,6 @@
     "cout_annuel": 1494.18,
     "cout_annuel_promo_deduite": 1494.18,
     "cout_3_ans_promo_deduite": 4482.55,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 1495.12,
-    "cout_annuel_promo_deduite": 1495.12,
-    "cout_3_ans_promo_deduite": 4485.35,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10446,6 +10435,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 1509.28,
+    "cout_annuel_promo_deduite": 1509.28,
+    "cout_3_ans_promo_deduite": 4527.85,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "geg-elec-verte-fixe-3-ans-hphc",
     "fournisseur": "GEG",
     "offre": "Mon Offre Elec Verte – Fixe 3 ans",
@@ -10523,17 +10523,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 1539.81,
-    "cout_annuel_promo_deduite": 1539.81,
-    "cout_3_ans_promo_deduite": 4619.43,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -10585,6 +10574,17 @@
     "cout_annuel": 1575.81,
     "cout_annuel_promo_deduite": 1575.81,
     "cout_3_ans_promo_deduite": 4727.43,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 1583.01,
+    "cout_annuel_promo_deduite": 1583.01,
+    "cout_3_ans_promo_deduite": 4749.03,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10681,9 +10681,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 2268.75,
-    "cout_annuel_promo_deduite": 2268.75,
-    "cout_3_ans_promo_deduite": 6806.25,
+    "cout_annuel": 2165.7,
+    "cout_annuel_promo_deduite": 2165.7,
+    "cout_3_ans_promo_deduite": 6497.1,
     "promo_an1": 0,
     "verification": "confirme"
    }
@@ -10752,17 +10752,6 @@
     "cout_annuel": 2140.36,
     "cout_annuel_promo_deduite": 2140.36,
     "cout_3_ans_promo_deduite": 6421.08,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
-    "id": "gaz-de-bordeaux-novafixe-hphc",
-    "fournisseur": "Gaz de Bordeaux",
-    "offre": "Novafixe Élec",
-    "option": "hphc",
-    "cout_annuel": 2155.1,
-    "cout_annuel_promo_deduite": 2155.1,
-    "cout_3_ans_promo_deduite": 6465.31,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -10855,6 +10844,17 @@
     "verification": "confirme"
    },
    {
+    "id": "gaz-de-bordeaux-novafixe-hphc",
+    "fournisseur": "Gaz de Bordeaux",
+    "offre": "Novafixe Élec",
+    "option": "hphc",
+    "cout_annuel": 2180.29,
+    "cout_annuel_promo_deduite": 2180.29,
+    "cout_3_ans_promo_deduite": 6540.86,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
     "id": "octopus-intelligent-hphc",
     "fournisseur": "Octopus Energy",
     "offre": "Intelligent Octopus",
@@ -10921,17 +10921,6 @@
     "verification": "confirme"
    },
    {
-    "id": "la-bellenergie-prudence-base",
-    "fournisseur": "la bellenergie",
-    "offre": "Prudence",
-    "option": "base",
-    "cout_annuel": 2234.56,
-    "cout_annuel_promo_deduite": 2234.56,
-    "cout_3_ans_promo_deduite": 6703.68,
-    "promo_an1": 0,
-    "verification": "confirme"
-   },
-   {
     "id": "edf-vert-electrique-hphc",
     "fournisseur": "EDF",
     "offre": "Vert Électrique",
@@ -10961,6 +10950,17 @@
     "cout_annuel": 2254.48,
     "cout_annuel_promo_deduite": 2254.48,
     "cout_3_ans_promo_deduite": 6763.44,
+    "promo_an1": 0,
+    "verification": "confirme"
+   },
+   {
+    "id": "la-bellenergie-prudence-base",
+    "fournisseur": "la bellenergie",
+    "offre": "Prudence",
+    "option": "base",
+    "cout_annuel": 2277.76,
+    "cout_annuel_promo_deduite": 2277.76,
+    "cout_3_ans_promo_deduite": 6833.28,
     "promo_an1": 0,
     "verification": "confirme"
    },
@@ -11079,9 +11079,9 @@
     "fournisseur": "ilek",
     "offre": "ÉnRFixe+ Élec",
     "option": "base",
-    "cout_annuel": 3205.0,
-    "cout_annuel_promo_deduite": 3205.0,
-    "cout_3_ans_promo_deduite": 9615.0,
+    "cout_annuel": 3021.8,
+    "cout_annuel_promo_deduite": 3021.8,
+    "cout_3_ans_promo_deduite": 9065.4,
     "promo_an1": 0,
     "verification": "confirme"
    }
