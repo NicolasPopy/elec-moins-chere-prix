@@ -2,7 +2,6 @@
 
 ## 2026-12-16
 - Aucun changement de prix.
-
 ## 2026-12-15
 - `gaz-de-bordeaux-novafixe-base` base (6 kVA) : 0.1919 → 0.1952
 - `gaz-de-bordeaux-novafixe-hphc` hc (6 kVA) : 0.1528 → 0.1552
