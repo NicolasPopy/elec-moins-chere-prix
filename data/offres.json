@@ -2,7 +2,7 @@
  "meta": {
   "nom": "ElecMoinsChere — base des prix de l'électricité",
   "version_schema": 1,
-  "mis_a_jour_le": "2026-12-16",
+  "mis_a_jour_le": "2026-12-17",
   "zone": "France métropolitaine continentale (hors Corse et DOM)",
   "unites": {
    "abonnement_mois": "€ TTC par mois",
@@ -321,6 +321,11 @@
      "url": "https://selectra.info/energie/actualites/marche/electricite-hausse-fevrier-2027-deja-programmee-cre",
      "type": "comparateur",
      "consulte_le": "2026-11-23"
+    },
+    {
+     "url": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-estimation-selectra-tempo",
+     "type": "comparateur",
+     "consulte_le": "2026-12-17"
     }
    ],
    "notes": [
@@ -331,7 +336,8 @@
     "03/11/2026 : aucune révision du Tarif Bleu en vigueur ou annoncée depuis le 1er août 2026 (prochaine échéance 1er février 2027, la CRE n'a rien proposé) ; 6 kVA Base 0,2001 €/kWh et 190,35 €/an confirmés par Selectra.",
     "16/11/2026 : grille complète 3 à 36 kVA (abonnements 12,13 à 53,88 €, kWh 0,2001 jusqu'à 6 kVA puis 0,1985 €) reconfirmée par Selectra (grille en vigueur au 01/08/2026, page mise à jour le 28/09). Aucune révision avant le 01/02/2027.",
     "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
-    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée.",
+    "17/12/2026 : toujours aucune nouvelle grille du Tarif Bleu en vigueur ou décidée. Selectra (article du 28/11/2026) : « La CRE n'a rien publié », proposition attendue mi-janvier 2027 ; les chiffres de février 2027 qu'il avance sont des estimations non officielles. Prix actuels (Base 6 kVA 0,2001 € TTC, abonnement 15,86 €) cohérents avec cet article. Grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -458,6 +464,11 @@
      "url": "https://selectra.info/energie/actualites/marche/electricite-hausse-fevrier-2027-deja-programmee-cre",
      "type": "comparateur",
      "consulte_le": "2026-11-23"
+    },
+    {
+     "url": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-estimation-selectra-tempo",
+     "type": "comparateur",
+     "consulte_le": "2026-12-17"
     }
    ],
    "notes": [
@@ -467,7 +478,8 @@
     "06/11/2026 : 6 kVA (HP 0,2142 / HC 0,1589 €, abonnement 15,86 €/mois) reconfirmé par fournisseurs-electricite.com ; aucune révision du TRV annoncée avant février 2027.",
     "16/11/2026 : abonnements 3 à 36 kVA (identiques à la Base) et HC 0,1589 € reconfirmés par Selectra ; HP non affiché sur la page lue, 0,2142 € conservé (confirmé le 06/11). Aucune révision avant le 01/02/2027.",
     "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
-    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée.",
+    "17/12/2026 : toujours aucune nouvelle grille du Tarif Bleu en vigueur ou décidée. Selectra (article du 28/11/2026) : « La CRE n'a rien publié », proposition attendue mi-janvier 2027 ; les chiffres de février 2027 qu'il avance sont des estimations non officielles. Prix actuels (Base 6 kVA 0,2001 € TTC, abonnement 15,86 €) cohérents avec cet article. Grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -613,6 +625,11 @@
      "url": "https://selectra.info/energie/actualites/marche/electricite-hausse-fevrier-2027-deja-programmee-cre",
      "type": "comparateur",
      "consulte_le": "2026-11-23"
+    },
+    {
+     "url": "https://selectra.info/energie/actualites/marche/tarif-bleu-fevrier-2027-estimation-selectra-tempo",
+     "type": "comparateur",
+     "consulte_le": "2026-12-17"
     }
    ],
    "notes": [
@@ -620,7 +637,8 @@
     "02/11/2026 : kWh des 6 postes et abonnement 9 kVA (19,70 €) reconfirmés par Selectra. Aucune révision du TRV annoncée avant le 01/02/2027 ; jours rouges possibles depuis le 01/11.",
     "16/11/2026 : les 6 prix du kWh et les abonnements 6 à 36 kVA (6 kVA 15,80 €) reconfirmés par Effy (tarifs en vigueur depuis le 01/08/2026). Aucune révision du TRV en vigueur avant le 01/02/2027 (article Selectra sur février 2027 : hausse probable, non chiffrée).",
     "23/11/2026 : aucune révision du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07) annonce une hausse « probable » au 01/02/2027, sans montant ni proposition CRE publiée ; grille inchangée.",
-    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée."
+    "13/12/2026 : aucune nouvelle grille du Tarif Bleu en vigueur ou décidée depuis le 01/08/2026 (délibération CRE 2026-147). Selectra (16/07/2026) : prochain mouvement au 01/02/2027, hausse « probable » non chiffrée ; grille inchangée.",
+    "17/12/2026 : toujours aucune nouvelle grille du Tarif Bleu en vigueur ou décidée. Selectra (article du 28/11/2026) : « La CRE n'a rien publié », proposition attendue mi-janvier 2027 ; les chiffres de février 2027 qu'il avance sont des estimations non officielles. Prix actuels (Base 6 kVA 0,2001 € TTC, abonnement 15,86 €) cohérents avec cet article. Grille inchangée."
    ],
    "derniere_verif": "2026-11-23"
   },
@@ -890,7 +908,8 @@
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "04/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "06/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -1790,7 +1809,8 @@
     "26/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, délégation refusée, recherche web sans contenu) ; valeurs inchangées.",
     "27/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "29/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture déléguée refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -1938,7 +1958,8 @@
     "13/11/2026 : page officielle EDF (offre désormais présentée sous le nom « Zen Week-End - Option Flex », grille TTC applicable au 15/09/2026) et Kelwatt confirment Éco HP 0,2142 / HC 0,1595, Sobriété HP 0,7467 / HC 0,2142 et les abonnements 6 à 36 kVA. Aucune source, officielle comprise, ne propose 3 kVA : ligne 3 kVA retirée (non confirmée depuis le 02/11).",
     "22/11/2026 : Kelwatt (24/09) confirme Éco HP 0,2142 / HC 0,1595, Sobriété HP 0,7467 / HC 0,2142, abonnements 6 à 36 kVA inchangés.",
     "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -2119,7 +2140,8 @@
     "13/11/2026 : kWh été/hiver (HP, HC, HSC) et abonnements 3 à 36 kVA reconfirmés par Selectra, Kelwatt et JeChange (grille du 15/09/2026, vérifiée les 4 et 12/11) ; fournisseurs-electricite.com concorde à 6 kVA.",
     "22/11/2026 : Selectra (relevé du 04/11) et Kelwatt (vérifié le 18/11) concordent : été HP 0,1588 / HC 0,1405 / HSC 0,0991, hiver HP 0,2722 / HC 0,2131 / HSC 0,1992, abonnements 3 à 36 kVA inchangés. Aucune promotion.",
     "28/11/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées."
+    "05/12/2026 : non revérifiée (lecture des pages impossible pendant la tâche planifiée : aucun outil WebFetch disponible, lecture par sous-agent refusée, recherche web limitée aux titres et URL) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-11-22"
   },
@@ -3893,7 +3915,8 @@
     "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "14/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4018,7 +4041,8 @@
     "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "14/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4386,7 +4410,8 @@
     "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "14/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -4508,7 +4533,8 @@
     "12/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent exclue par la consigne, recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "13/12/2026 : non revérifiée (lecture des pages par sous-agent refusée par le contrôle d'autorisation, aucun outil WebFetch direct ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
     "14/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session, lecture par sous-agent refusée par le contrôle d'autorisation ; recherche web limitée aux titres et URL) ; valeurs inchangées.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-10-30",
    "verification_manuelle": {
@@ -5869,7 +5895,8 @@
     "13/12/2026 : Kelwatt (« tarifs TTC vérifiés le 11/12/2026 »), Selectra (relevé du 10/12/2026, « en vigueur au 1er décembre 2026 ») et JeChange (« prix TTC à jour au 10/12/2026 ») affichent désormais tous trois Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC, abonnements inchangés (6 kVA 15,46 €/mois, 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » (lecture du PDF toujours désordonnée) donne encore Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC. Écart comparateurs / valeur actuelle 0,2322 € : +22,5 %, contredit par la grille officielle prioritaire : valeur conservée. Abonnements concordants (comparateurs). Conflit maintenu : grille officielle à relire visuellement. Aucune promotion hors parrainage.",
     "14/12/2026 : Kelwatt (« Tarifs TTC vérifiés le 13/12/2026 », prix modifiés le 01/12/2026) et Selectra (« Mis à jour le 10 décembre 2026 ») affichent toujours Base 0,2845 € TTC, HC 0,2499 € (HP 0,3044 € chez Kelwatt), abonnements 3 à 36 kVA inchangés (6 kVA 185,52 €/an = 15,46 €/mois). La grille officielle happ-e « prix en vigueur au 01/12/2026 » reste illisible en extraction texte (valeurs 0,16285 / 0,23216 et 0,16932 / 0,23993 / 0,14807 / 0,21443 sans libellé fiable ; abonnement 36,96 HTT / 44,35 TTC identique à toutes les puissances). Écart comparateurs / valeur actuelle > 10 % non confirmé par la grille officielle : valeurs conservées, conflit maintenu, grille officielle à relire visuellement. Aucune promotion hors parrainage. Lecture faite par sous-agent web-fetch (pas d'outil WebFetch direct).",
     "15/12/2026 : Kelwatt (« Tarifs TTC vérifiés le 13/12/2026 »), Selectra (mis à jour le 10/12/2026) et fournisseurs-electricite.com (tarifs vérifiés le 13/12/2026, 6 kVA) affichent toujours Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC et des abonnements inchangés (6 kVA 185,52 €/an = 15,46 €/mois ; 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » reste illisible en extraction texte (0,16285 HTT / 0,23216 TTC, 0,16932 / 0,23993, 0,14807 / 0,21443 sans libellé sûr). Écart > 10 % contredit par la grille officielle prioritaire : valeurs conservées, conflit maintenu, grille officielle à relire visuellement. Aucune promotion hors parrainage.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-12-15"
   },
@@ -6193,7 +6220,8 @@
     "13/12/2026 : Kelwatt (« tarifs TTC vérifiés le 11/12/2026 »), Selectra (relevé du 10/12/2026, « en vigueur au 1er décembre 2026 ») et JeChange (« prix TTC à jour au 10/12/2026 ») affichent désormais tous trois Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC, abonnements inchangés (6 kVA 15,46 €/mois, 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » (lecture du PDF toujours désordonnée) donne encore Base 0,23216 / HP 0,23993 / HC 0,21443 € TTC. Écart comparateurs / valeurs actuelles (HP 0,2399, HC 0,1887 €) : +26,9 % et +32,4 %, contredit par la grille officielle prioritaire : valeurs conservées. Abonnements concordants (comparateurs). Conflit maintenu : grille officielle à relire visuellement. Aucune promotion hors parrainage.",
     "14/12/2026 : Kelwatt (« Tarifs TTC vérifiés le 13/12/2026 », prix modifiés le 01/12/2026) et Selectra (« Mis à jour le 10 décembre 2026 ») affichent toujours Base 0,2845 € TTC, HC 0,2499 € (HP 0,3044 € chez Kelwatt), abonnements 3 à 36 kVA inchangés (6 kVA 185,52 €/an = 15,46 €/mois). La grille officielle happ-e « prix en vigueur au 01/12/2026 » reste illisible en extraction texte (valeurs 0,16285 / 0,23216 et 0,16932 / 0,23993 / 0,14807 / 0,21443 sans libellé fiable ; abonnement 36,96 HTT / 44,35 TTC identique à toutes les puissances). Écart comparateurs / valeur actuelle > 10 % non confirmé par la grille officielle : valeurs conservées, conflit maintenu, grille officielle à relire visuellement. Aucune promotion hors parrainage. Lecture faite par sous-agent web-fetch (pas d'outil WebFetch direct).",
     "15/12/2026 : Kelwatt (« Tarifs TTC vérifiés le 13/12/2026 »), Selectra (mis à jour le 10/12/2026) et fournisseurs-electricite.com (tarifs vérifiés le 13/12/2026, 6 kVA) affichent toujours Base 0,2845 / HP 0,3044 / HC 0,2499 € TTC et des abonnements inchangés (6 kVA 185,52 €/an = 15,46 €/mois ; 142,44 à 616,92 €/an de 3 à 36 kVA). La grille officielle happ-e « prix en vigueur au 01/12/2026 » reste illisible en extraction texte (0,16285 HTT / 0,23216 TTC, 0,16932 / 0,23993, 0,14807 / 0,21443 sans libellé sûr). Écart > 10 % contredit par la grille officielle prioritaire : valeurs conservées, conflit maintenu, grille officielle à relire visuellement. Aucune promotion hors parrainage.",
-    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées."
+    "16/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture par sous-agent refusée par le contrôle d'autorisation pour cette offre, ou rapport de lecture non reçu) ; valeurs inchangées.",
+    "17/12/2026 : non revérifiée (aucun outil WebFetch direct dans la session ; lecture des pages par sous-agent refusée par le contrôle d'autorisation) ; valeurs inchangées."
    ],
    "derniere_verif": "2026-12-15"
   },
